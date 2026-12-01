@@ -140392,7 +140392,7 @@
     },
     "616": {
       "id": 616,
-      "name": "Soak Fast",
+      "name": "Soak",
       "proto": "SOAK_FAST",
       "power": 6
     },
