@@ -656,7 +656,8 @@
       ],
       "quickMoves": [
         202,
-        230
+        230,
+        283
       ],
       "chargedMoves": [
         39,
@@ -2979,7 +2980,8 @@
         87,
         108,
         125,
-        301
+        301,
+        382
       ],
       "eliteQuickMoves": [
         222
@@ -9662,7 +9664,8 @@
         78,
         107,
         108,
-        284
+        284,
+        391
       ],
       "eliteQuickMoves": [
         221
@@ -9980,12 +9983,15 @@
       ],
       "quickMoves": [
         205,
-        207
+        207,
+        208
       ],
       "chargedMoves": [
+        28,
         77,
         78,
-        79
+        79,
+        251
       ],
       "eliteQuickMoves": [],
       "eliteChargedMoves": [],
@@ -11106,6 +11112,7 @@
       ],
       "chargedMoves": [
         62,
+        106,
         107,
         259
       ],
@@ -14334,6 +14341,7 @@
         13
       ],
       "quickMoves": [
+        205,
         221,
         249
       ],
@@ -14718,6 +14726,7 @@
         6
       ],
       "quickMoves": [
+        207,
         227,
         243
       ],
@@ -23439,7 +23448,8 @@
         246,
         268,
         310,
-        471
+        471,
+        488
       ],
       "eliteQuickMoves": [],
       "eliteChargedMoves": [],
@@ -27318,6 +27328,7 @@
         261
       ],
       "chargedMoves": [
+        64,
         89,
         105,
         259,
@@ -29552,7 +29563,8 @@
       "chargedMoves": [
         32,
         247,
-        252
+        252,
+        372
       ],
       "eliteQuickMoves": [],
       "eliteChargedMoves": [
@@ -29621,6 +29633,7 @@
       ],
       "chargedMoves": [
         31,
+        39,
         40,
         247
       ],
@@ -31161,6 +31174,7 @@
         42,
         245,
         256,
+        317,
         341
       ],
       "eliteQuickMoves": [
@@ -35831,7 +35845,8 @@
         111,
         273,
         277,
-        293
+        293,
+        488
       ],
       "eliteQuickMoves": [],
       "eliteChargedMoves": [],
@@ -43554,11 +43569,13 @@
         11
       ],
       "quickMoves": [
+        207,
         227,
         230
       ],
       "chargedMoves": [
         62,
+        64,
         131,
         284,
         383
@@ -46334,12 +46351,15 @@
       ],
       "quickMoves": [
         206,
-        225
+        225,
+        250
       ],
       "chargedMoves": [
         35,
+        58,
         79,
-        279
+        279,
+        306
       ],
       "eliteQuickMoves": [],
       "eliteChargedMoves": [],
@@ -46416,6 +46436,8 @@
         83,
         279,
         303,
+        306,
+        353,
         383
       ],
       "eliteQuickMoves": [
@@ -47187,6 +47209,7 @@
       "chargedMoves": [
         33,
         88,
+        123,
         284,
         383
       ],
@@ -51170,6 +51193,7 @@
       "chargedMoves": [
         24,
         101,
+        125,
         279
       ],
       "eliteQuickMoves": [],
@@ -51255,6 +51279,7 @@
         16,
         101,
         116,
+        125,
         270
       ],
       "eliteQuickMoves": [],
@@ -53375,7 +53400,8 @@
         62,
         63,
         83,
-        127
+        127,
+        353
       ],
       "eliteQuickMoves": [],
       "eliteChargedMoves": [],
@@ -54676,7 +54702,8 @@
         131,
         254,
         276,
-        279
+        279,
+        488
       ],
       "eliteQuickMoves": [],
       "eliteChargedMoves": [],
@@ -58889,7 +58916,8 @@
         70,
         258,
         304,
-        393
+        393,
+        488
       ],
       "eliteQuickMoves": [],
       "eliteChargedMoves": [],
@@ -58953,7 +58981,8 @@
         11
       ],
       "quickMoves": [
-        243
+        243,
+        616
       ],
       "chargedMoves": [
         276
@@ -59603,6 +59632,7 @@
         274
       ],
       "chargedMoves": [
+        42,
         82,
         125,
         277,
@@ -63574,11 +63604,14 @@
       ],
       "quickMoves": [
         202,
-        206
+        206,
+        250
       ],
       "chargedMoves": [
+        26,
         78,
-        279
+        279,
+        353
       ],
       "eliteQuickMoves": [],
       "eliteChargedMoves": [],
@@ -70639,6 +70672,7 @@
       "chargedMoves": [
         62,
         63,
+        246,
         259
       ],
       "eliteQuickMoves": [],
@@ -73427,6 +73461,7 @@
       "chargedMoves": [
         45,
         256,
+        391,
         471
       ],
       "eliteQuickMoves": [],
@@ -77915,8 +77950,10 @@
       ],
       "chargedMoves": [
         32,
+        64,
         79,
-        259
+        259,
+        304
       ],
       "eliteChargedMoves": [],
       "types": [
@@ -77979,6 +78016,8 @@
       ],
       "chargedMoves": [
         32,
+        64,
+        123,
         251,
         259
       ],
@@ -96668,6 +96707,13 @@
       "type": "Global Event Ticket",
       "category": "Global Event Ticket"
     },
+    "2278": {
+      "itemId": 2278,
+      "itemName": "Event Ticket S25 2026 04",
+      "proto": "ITEM_EVENT_TICKET_S25_2026_04",
+      "type": "Global Event Ticket",
+      "category": "Global Event Ticket"
+    },
     "2290": {
       "itemId": 2290,
       "itemName": "Event Ticket S25 2026 16",
@@ -96791,7 +96837,7 @@
       "fast": false,
       "type": 5,
       "pvpPower": 70,
-      "pvpEnergyDelta": -50,
+      "pvpEnergyDelta": -45,
       "power": 100,
       "durationMs": 4500,
       "energyDelta": -50
@@ -96802,7 +96848,7 @@
       "proto": "CROSS_CHOP",
       "fast": false,
       "type": 2,
-      "pvpPower": 55,
+      "pvpPower": 60,
       "pvpEnergyDelta": -35,
       "power": 50,
       "durationMs": 1500,
@@ -96934,7 +96980,7 @@
       "proto": "HEAT_WAVE",
       "fast": false,
       "type": 10,
-      "pvpPower": 75,
+      "pvpPower": 85,
       "pvpEnergyDelta": -45,
       "power": 95,
       "durationMs": 3000,
@@ -97163,8 +97209,8 @@
       "proto": "ROCK_SLIDE",
       "fast": false,
       "type": 6,
-      "pvpPower": 75,
-      "pvpEnergyDelta": -45,
+      "pvpPower": 70,
+      "pvpEnergyDelta": -40,
       "power": 75,
       "durationMs": 2500,
       "energyDelta": -50
@@ -97500,8 +97546,8 @@
       "proto": "MUD_BOMB",
       "fast": false,
       "type": 5,
-      "pvpPower": 65,
-      "pvpEnergyDelta": -45,
+      "pvpPower": 75,
+      "pvpEnergyDelta": -50,
       "power": 60,
       "durationMs": 2500,
       "energyDelta": -33
@@ -97650,7 +97696,7 @@
       "fast": false,
       "type": 14,
       "pvpPower": 90,
-      "pvpEnergyDelta": -45,
+      "pvpEnergyDelta": -50,
       "power": 95,
       "durationMs": 2500,
       "energyDelta": -50
@@ -98256,7 +98302,7 @@
       "fast": true,
       "type": 6,
       "pvpPower": 8,
-      "pvpEnergyDelta": 5,
+      "pvpEnergyDelta": 4,
       "pvpDurationTurns": 1,
       "power": 13,
       "durationMs": 1000,
@@ -99546,8 +99592,8 @@
       "proto": "SYNCHRONOISE",
       "fast": false,
       "type": 14,
-      "pvpPower": 80,
-      "pvpEnergyDelta": -50,
+      "pvpPower": 65,
+      "pvpEnergyDelta": -35,
       "power": 80,
       "durationMs": 2500,
       "energyDelta": -50
@@ -100058,7 +100104,7 @@
       "proto": "BRUTAL_SWING",
       "fast": false,
       "type": 17,
-      "pvpPower": 55,
+      "pvpPower": 60,
       "pvpEnergyDelta": -35,
       "power": 65,
       "durationMs": 2000,
@@ -100392,7 +100438,7 @@
       "fast": false,
       "type": 15,
       "pvpPower": 60,
-      "pvpEnergyDelta": -45,
+      "pvpEnergyDelta": -40,
       "pvpBuffs": {
         "attackerAttackStatStageChange": 1,
         "buffActivationChance": 1
@@ -100451,7 +100497,7 @@
       "proto": "BLEAKWIND_STORM",
       "fast": false,
       "type": 3,
-      "pvpPower": 60,
+      "pvpPower": 70,
       "pvpEnergyDelta": -45,
       "pvpBuffs": {
         "targetAttackStatStageChange": -1,
@@ -100467,7 +100513,7 @@
       "proto": "SANDSEAR_STORM",
       "fast": false,
       "type": 5,
-      "pvpPower": 60,
+      "pvpPower": 70,
       "pvpEnergyDelta": -45,
       "pvpBuffs": {
         "targetAttackStatStageChange": -1,
@@ -100483,7 +100529,7 @@
       "proto": "WILDBOLT_STORM",
       "fast": false,
       "type": 13,
-      "pvpPower": 60,
+      "pvpPower": 70,
       "pvpEnergyDelta": -45,
       "pvpBuffs": {
         "targetAttackStatStageChange": -1,

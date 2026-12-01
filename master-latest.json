@@ -429,7 +429,8 @@
       ],
       "quick_moves": [
         "Bite",
-        "Water Gun"
+        "Water Gun",
+        "Waterfall"
       ],
       "charged_moves": [
         "Ice Beam",
@@ -2436,7 +2437,8 @@
         "Moonblast",
         "Psychic",
         "Swift",
-        "Meteor Mash"
+        "Meteor Mash",
+        "Mystical Fire"
       ],
       "gen_id": 1,
       "generation": "Kanto",
@@ -4627,8 +4629,10 @@
           ],
           "charged_moves": [
             "Stone Edge",
+            "Rock Slide",
             "Thunderbolt",
-            "Rock Blast"
+            "Rock Blast",
+            "Earth Power"
           ],
           "types": [
             "Rock",
@@ -4699,6 +4703,8 @@
           ],
           "charged_moves": [
             "Stone Edge",
+            "Rock Slide",
+            "Brick Break",
             "Wild Charge",
             "Rock Blast"
           ],
@@ -7192,7 +7198,8 @@
         "Thunder",
         "Hydro Pump",
         "Psychic",
-        "Surf"
+        "Surf",
+        "Triple Axel"
       ],
       "gen_id": 1,
       "generation": "Kanto",
@@ -7405,12 +7412,15 @@
       ],
       "quick_moves": [
         "Thunder Shock",
-        "Low Kick"
+        "Low Kick",
+        "Karate Chop"
       ],
       "charged_moves": [
+        "Cross Chop",
         "Thunder Punch",
         "Thunder",
-        "Thunderbolt"
+        "Thunderbolt",
+        "Wild Charge"
       ],
       "gen_id": 1,
       "generation": "Kanto",
@@ -8206,6 +8216,7 @@
       ],
       "charged_moves": [
         "Ancient Power",
+        "Scald",
         "Hydro Pump",
         "Rock Blast"
       ],
@@ -10328,6 +10339,7 @@
         "Electric"
       ],
       "quick_moves": [
+        "Thunder Shock",
         "Tackle",
         "Charge Beam"
       ],
@@ -10564,6 +10576,7 @@
         "Rock"
       ],
       "quick_moves": [
+        "Low Kick",
         "Rock Throw",
         "Counter"
       ],
@@ -16415,7 +16428,8 @@
         "Dynamic Punch",
         "Heavy Slam",
         "Super Power",
-        "Upper Hand"
+        "Upper Hand",
+        "Chilling Water"
       ],
       "gen_id": 3,
       "generation": "Hoenn",
@@ -18914,6 +18928,7 @@
         "Struggle Bug"
       ],
       "charged_moves": [
+        "Rock Slide",
         "Cross Poison",
         "Water Pulse",
         "Rock Blast",
@@ -20356,7 +20371,8 @@
       "charged_moves": [
         "Stone Edge",
         "Focus Blast",
-        "Zap Cannon"
+        "Zap Cannon",
+        "Meteor Beam"
       ],
       "gen_id": 3,
       "generation": "Hoenn",
@@ -20393,6 +20409,7 @@
       ],
       "charged_moves": [
         "Earthquake",
+        "Ice Beam",
         "Blizzard",
         "Focus Blast"
       ],
@@ -21398,6 +21415,7 @@
         "Heat Wave",
         "Close Combat",
         "Brave Bird",
+        "Blaze Kick",
         "Fly"
       ],
       "gen_id": 4,
@@ -24438,7 +24456,8 @@
         "Icy Wind",
         "Energy Ball",
         "Outrage",
-        "Weather Ball Ice"
+        "Weather Ball Ice",
+        "Chilling Water"
       ],
       "gen_id": 4,
       "generation": "Sinnoh",
@@ -29536,11 +29555,13 @@
         "Water"
       ],
       "quick_moves": [
+        "Low Kick",
         "Rock Throw",
         "Water Gun"
       ],
       "charged_moves": [
         "Ancient Power",
+        "Rock Slide",
         "Body Slam",
         "Surf",
         "Liquidation"
@@ -31351,12 +31372,15 @@
       ],
       "quick_moves": [
         "Spark",
-        "Acid"
+        "Acid",
+        "Volt Switch"
       ],
       "charged_moves": [
         "Discharge",
+        "Aqua Tail",
         "Thunderbolt",
-        "Crunch"
+        "Crunch",
+        "Lunge"
       ],
       "gen_id": 5,
       "generation": "Unova",
@@ -31407,6 +31431,8 @@
         "Dragon Claw",
         "Crunch",
         "Acid Spray",
+        "Lunge",
+        "Psychic Fangs",
         "Liquidation"
       ],
       "gen_id": 5,
@@ -31899,6 +31925,7 @@
       "charged_moves": [
         "Ice Punch",
         "Play Rough",
+        "Brick Break",
         "Surf",
         "Liquidation"
       ],
@@ -34940,6 +34967,7 @@
       "charged_moves": [
         "Flamethrower",
         "Flame Charge",
+        "Swift",
         "Crunch"
       ],
       "gen_id": 6,
@@ -35007,6 +35035,7 @@
         "Dark Pulse",
         "Flame Charge",
         "Solar Beam",
+        "Swift",
         "Overheat"
       ],
       "gen_id": 6,
@@ -36500,7 +36529,8 @@
         "Ancient Power",
         "Rock Tomb",
         "Dragon Claw",
-        "Stomp"
+        "Stomp",
+        "Psychic Fangs"
       ],
       "gen_id": 6,
       "generation": "Kalos",
@@ -37404,7 +37434,8 @@
         "Body Slam",
         "Avalanche",
         "Mirror Coat",
-        "Crunch"
+        "Crunch",
+        "Chilling Water"
       ],
       "gen_id": 6,
       "generation": "Kalos",
@@ -40247,7 +40278,8 @@
         "Shadow Ball",
         "Sand Tomb",
         "Earth Power",
-        "Scorching Sands"
+        "Scorching Sands",
+        "Chilling Water"
       ],
       "gen_id": 7,
       "generation": "Alola",
@@ -40279,7 +40311,8 @@
         "Water"
       ],
       "quick_moves": [
-        "Counter"
+        "Counter",
+        "Soak"
       ],
       "charged_moves": [
         "Mirror Coat"
@@ -40880,6 +40913,7 @@
         "Extrasensory"
       ],
       "charged_moves": [
+        "Heat Wave",
         "Dragon Pulse",
         "Swift",
         "Outrage",
@@ -43375,11 +43409,14 @@
       ],
       "quick_moves": [
         "Bite",
-        "Spark"
+        "Spark",
+        "Volt Switch"
       ],
       "charged_moves": [
+        "Dig",
         "Thunder",
-        "Crunch"
+        "Crunch",
+        "Psychic Fangs"
       ],
       "gen_id": 8,
       "generation": "Galar",
@@ -48010,6 +48047,7 @@
       "charged_moves": [
         "Ancient Power",
         "Rock Tomb",
+        "Dynamic Punch",
         "Rock Blast"
       ],
       "gen_id": 9,
@@ -49763,6 +49801,7 @@
       "charged_moves": [
         "Aerial Ace",
         "Brave Bird",
+        "Triple Axel",
         "Upper Hand"
       ],
       "gen_id": 9,
@@ -53359,6 +53398,12 @@
     "2276": {
       "name": "Event Ticket S25 2026 02",
       "proto": "ITEM_EVENT_TICKET_S25_2026_02",
+      "type": "Global Event Ticket",
+      "category": "Global Event Ticket"
+    },
+    "2278": {
+      "name": "Event Ticket S25 2026 04",
+      "proto": "ITEM_EVENT_TICKET_S25_2026_04",
       "type": "Global Event Ticket",
       "category": "Global Event Ticket"
     },
