@@ -9889,7 +9889,15 @@
         "baseStamina": 163
       },
       "thirdMoveStardust": 50000,
-      "thirdMoveCandy": 50
+      "thirdMoveCandy": 50,
+      "evolutions": [
+        {
+          "evoId": 465,
+          "id": 3373,
+          "candyCost": 100,
+          "itemRequirement": "Sinnoh Stone"
+        }
+      ]
     },
     "115_0": {
       "name": "Kangaskhan",
@@ -15194,12 +15202,12 @@
       "id": 194,
       "types": [
         {
-          "id": 5,
-          "name": "Ground"
+          "id": 4,
+          "name": "Poison"
         },
         {
-          "id": 11,
-          "name": "Water"
+          "id": 5,
+          "name": "Ground"
         }
       ],
       "form": {
@@ -15212,7 +15220,14 @@
         "baseStamina": 146
       },
       "thirdMoveStardust": 50000,
-      "thirdMoveCandy": 50
+      "thirdMoveCandy": 50,
+      "evolutions": [
+        {
+          "evoId": 980,
+          "id": 3371,
+          "candyCost": 50
+        }
+      ]
     },
     "195_0": {
       "name": "Quagsire",
@@ -53943,7 +53958,11 @@
         {
           "evoId": 773,
           "id": 2689,
-          "candyCost": 200
+          "candyCost": 50,
+          "questRequirement": {
+            "target": 20,
+            "i18n": "Earn {{amount}} hearts with your buddy"
+          }
         }
       ]
     },
@@ -53971,7 +53990,11 @@
         {
           "evoId": 773,
           "id": 2689,
-          "candyCost": 200
+          "candyCost": 50,
+          "questRequirement": {
+            "target": 20,
+            "i18n": "Earn {{amount}} hearts with your buddy"
+          }
         }
       ]
     },
@@ -70789,6 +70812,9 @@
     },
     "2276": {
       "name": "Event Ticket S25 2026 02"
+    },
+    "2277": {
+      "name": "Event Ticket S25 2026 03"
     },
     "2278": {
       "name": "Event Ticket S25 2026 04"
