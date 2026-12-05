@@ -58255,7 +58255,8 @@
       "genId": 7,
       "generation": "Alola",
       "forms": [
-        3109
+        3109,
+        3385
       ],
       "sizeSettings": [
         {
@@ -58329,7 +58330,8 @@
       "genId": 7,
       "generation": "Alola",
       "forms": [
-        3110
+        3110,
+        3386
       ],
       "sizeSettings": [
         {
@@ -58408,7 +58410,8 @@
       "genId": 7,
       "generation": "Alola",
       "forms": [
-        3111
+        3111,
+        3387
       ],
       "sizeSettings": [
         {
@@ -94930,6 +94933,21 @@
       "isCostume": true,
       "eliteQuickMoves": [],
       "eliteChargedMoves": []
+    },
+    "3385": {
+      "formName": "Feb 2027",
+      "proto": "BOUNSWEET_FEB_2027",
+      "formId": 3385
+    },
+    "3386": {
+      "formName": "Feb 2027",
+      "proto": "STEENEE_FEB_2027",
+      "formId": 3386
+    },
+    "3387": {
+      "formName": "Feb 2027",
+      "proto": "TSAREENA_FEB_2027",
+      "formId": 3387
     }
   },
   "types": {
