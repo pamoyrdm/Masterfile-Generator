@@ -25278,7 +25278,8 @@
           "attack": 289,
           "defense": 194,
           "stamina": 172,
-          "unreleased": true
+          "height": 2.6,
+          "weight": 29.6
         }
       }
     },
@@ -53457,6 +53458,12 @@
     "2278": {
       "name": "Event Ticket S25 2026 04",
       "proto": "ITEM_EVENT_TICKET_S25_2026_04",
+      "type": "Global Event Ticket",
+      "category": "Global Event Ticket"
+    },
+    "2280": {
+      "name": "Event Ticket S25 2026 06",
+      "proto": "ITEM_EVENT_TICKET_S25_2026_06",
       "type": "Global Event Ticket",
       "category": "Global Event Ticket"
     },

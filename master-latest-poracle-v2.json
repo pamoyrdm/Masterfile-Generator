@@ -33311,6 +33311,16 @@
             "baseStamina": 172
           },
           "unreleased": true
+        },
+        {
+          "tempEvoId": 1,
+          "stats": {
+            "baseAttack": 289,
+            "baseDefense": 194,
+            "baseStamina": 172
+          },
+          "firstEnergyCost": 300,
+          "subsequentEnergyCost": 60
         }
       ]
     },
@@ -33347,6 +33357,16 @@
             "baseStamina": 172
           },
           "unreleased": true
+        },
+        {
+          "tempEvoId": 1,
+          "stats": {
+            "baseAttack": 289,
+            "baseDefense": 194,
+            "baseStamina": 172
+          },
+          "firstEnergyCost": 300,
+          "subsequentEnergyCost": 60
         }
       ]
     },
@@ -70881,6 +70901,9 @@
     },
     "2278": {
       "name": "Event Ticket S25 2026 04"
+    },
+    "2280": {
+      "name": "Event Ticket S25 2026 06"
     },
     "2290": {
       "name": "Event Ticket S25 2026 16"

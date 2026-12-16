@@ -28375,7 +28375,6 @@
       "ultraBeast": false,
       "buddyGroupNumber": 2,
       "buddyDistance": 3,
-      "buddyMegaEnergy": 15,
       "thirdMoveStardust": 50000,
       "thirdMoveCandy": 50,
       "gymDefenderEligible": true,
@@ -28461,7 +28460,6 @@
       "ultraBeast": false,
       "buddyGroupNumber": 3,
       "buddyDistance": 3,
-      "buddyMegaEnergy": 15,
       "thirdMoveStardust": 50000,
       "thirdMoveCandy": 50,
       "gymDefenderEligible": true,
@@ -37241,14 +37239,11 @@
       "ultraBeast": false,
       "buddyGroupNumber": 2,
       "buddyDistance": 3,
-      "buddyMegaEnergy": 15,
       "thirdMoveStardust": 50000,
       "thirdMoveCandy": 50,
       "gymDefenderEligible": true,
       "tradable": true,
       "transferable": true,
-      "purificationDust": 3000,
-      "purificationCandy": 3,
       "tempEvolutions": [
         {
           "tempEvoId": 1,
@@ -37256,8 +37251,20 @@
           "defense": 194,
           "stamina": 172,
           "unreleased": true
+        },
+        {
+          "tempEvoId": 1,
+          "attack": 289,
+          "defense": 194,
+          "stamina": 172,
+          "height": 2.6,
+          "weight": 29.6,
+          "firstEnergyCost": 300,
+          "subsequentEnergyCost": 60
         }
-      ]
+      ],
+      "purificationDust": 3000,
+      "purificationCandy": 3
     },
     "479": {
       "pokemonName": "Rotom",
@@ -84985,8 +84992,6 @@
       "formName": "Normal",
       "proto": "FROSLASS_NORMAL",
       "formId": 1844,
-      "purificationDust": 3000,
-      "purificationCandy": 3,
       "tempEvolutions": [
         {
           "tempEvoId": 1,
@@ -84994,8 +84999,20 @@
           "defense": 194,
           "stamina": 172,
           "unreleased": true
+        },
+        {
+          "tempEvoId": 1,
+          "attack": 289,
+          "defense": 194,
+          "stamina": 172,
+          "height": 2.6,
+          "weight": 29.6,
+          "firstEnergyCost": 300,
+          "subsequentEnergyCost": 60
         }
-      ]
+      ],
+      "purificationDust": 3000,
+      "purificationCandy": 3
     },
     "1847": {
       "formName": "Normal",
@@ -96790,6 +96807,13 @@
       "itemId": 2278,
       "itemName": "Event Ticket S25 2026 04",
       "proto": "ITEM_EVENT_TICKET_S25_2026_04",
+      "type": "Global Event Ticket",
+      "category": "Global Event Ticket"
+    },
+    "2280": {
+      "itemId": 2280,
+      "itemName": "Event Ticket S25 2026 06",
+      "proto": "ITEM_EVENT_TICKET_S25_2026_06",
       "type": "Global Event Ticket",
       "category": "Global Event Ticket"
     },
