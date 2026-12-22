@@ -59130,14 +59130,30 @@
       ],
       "quickMoves": [
         202,
-        221,
-        282
+        213,
+        240,
+        255,
+        278,
+        282,
+        326,
+        327,
+        402
       ],
       "chargedMoves": [
+        24,
+        39,
         45,
+        50,
+        64,
+        70,
         74,
+        79,
+        83,
         100,
-        344
+        279,
+        284,
+        344,
+        353
       ],
       "eliteQuickMoves": [],
       "eliteChargedMoves": [],
@@ -88718,6 +88734,23 @@
       "formName": "Bug",
       "proto": "SILVALLY_BUG",
       "formId": 2690,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        603
+      ],
       "types": [
         7
       ]
@@ -88726,6 +88759,23 @@
       "formName": "Dark",
       "proto": "SILVALLY_DARK",
       "formId": 2691,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        613
+      ],
       "types": [
         17
       ]
@@ -88734,6 +88784,23 @@
       "formName": "Dragon",
       "proto": "SILVALLY_DRAGON",
       "formId": 2692,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        612
+      ],
       "types": [
         16
       ]
@@ -88742,6 +88809,23 @@
       "formName": "Electric",
       "proto": "SILVALLY_ELECTRIC",
       "formId": 2693,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        609
+      ],
       "types": [
         13
       ]
@@ -88750,6 +88834,23 @@
       "formName": "Fairy",
       "proto": "SILVALLY_FAIRY",
       "formId": 2694,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        614
+      ],
       "types": [
         18
       ]
@@ -88758,6 +88859,23 @@
       "formName": "Fighting",
       "proto": "SILVALLY_FIGHTING",
       "formId": 2695,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        598
+      ],
       "types": [
         2
       ]
@@ -88766,6 +88884,23 @@
       "formName": "Fire",
       "proto": "SILVALLY_FIRE",
       "formId": 2696,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        606
+      ],
       "types": [
         10
       ]
@@ -88774,6 +88909,23 @@
       "formName": "Flying",
       "proto": "SILVALLY_FLYING",
       "formId": 2697,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        599
+      ],
       "types": [
         3
       ]
@@ -88782,6 +88934,23 @@
       "formName": "Ghost",
       "proto": "SILVALLY_GHOST",
       "formId": 2698,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        604
+      ],
       "types": [
         8
       ]
@@ -88790,6 +88959,23 @@
       "formName": "Grass",
       "proto": "SILVALLY_GRASS",
       "formId": 2699,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        608
+      ],
       "types": [
         12
       ]
@@ -88798,6 +88984,23 @@
       "formName": "Ground",
       "proto": "SILVALLY_GROUND",
       "formId": 2700,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        601
+      ],
       "types": [
         5
       ]
@@ -88806,6 +89009,23 @@
       "formName": "Ice",
       "proto": "SILVALLY_ICE",
       "formId": 2701,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        611
+      ],
       "types": [
         15
       ]
@@ -88814,6 +89034,23 @@
       "formName": "Poison",
       "proto": "SILVALLY_POISON",
       "formId": 2702,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        600
+      ],
       "types": [
         4
       ]
@@ -88822,6 +89059,23 @@
       "formName": "Psychic",
       "proto": "SILVALLY_PSYCHIC",
       "formId": 2703,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        610
+      ],
       "types": [
         14
       ]
@@ -88830,6 +89084,23 @@
       "formName": "Rock",
       "proto": "SILVALLY_ROCK",
       "formId": 2704,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        602
+      ],
       "types": [
         6
       ]
@@ -88838,6 +89109,23 @@
       "formName": "Steel",
       "proto": "SILVALLY_STEEL",
       "formId": 2705,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        605
+      ],
       "types": [
         9
       ]
@@ -88846,6 +89134,23 @@
       "formName": "Water",
       "proto": "SILVALLY_WATER",
       "formId": 2706,
+      "chargedMoves": [
+        24,
+        39,
+        45,
+        50,
+        64,
+        70,
+        74,
+        79,
+        83,
+        100,
+        279,
+        284,
+        344,
+        353,
+        607
+      ],
       "types": [
         11
       ]

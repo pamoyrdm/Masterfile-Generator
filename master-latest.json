@@ -40445,14 +40445,30 @@
       ],
       "quick_moves": [
         "Bite",
-        "Tackle",
-        "Take Down"
+        "Shadow Claw",
+        "Fire Fang",
+        "Air Slash",
+        "Snarl",
+        "Take Down",
+        "Thunder Fang",
+        "Ice Fang",
+        "Metal Sound"
       ],
       "charged_moves": [
+        "Flamethrower",
+        "Ice Beam",
         "Aerial Ace",
+        "Poison Fang",
+        "Rock Slide",
+        "Shadow Ball",
         "Iron Head",
+        "Thunderbolt",
+        "Dragon Claw",
         "X Scissor",
-        "Tri Attack"
+        "Crunch",
+        "Surf",
+        "Tri Attack",
+        "Psychic Fangs"
       ],
       "gen_id": 7,
       "generation": "Alola",
@@ -40464,6 +40480,23 @@
         "2690": {
           "name": "Bug",
           "proto": "SILVALLY_BUG",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Bug"
+          ],
           "types": [
             "Bug"
           ]
@@ -40471,6 +40504,23 @@
         "2691": {
           "name": "Dark",
           "proto": "SILVALLY_DARK",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Dark"
+          ],
           "types": [
             "Dark"
           ]
@@ -40478,6 +40528,23 @@
         "2692": {
           "name": "Dragon",
           "proto": "SILVALLY_DRAGON",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Dragon"
+          ],
           "types": [
             "Dragon"
           ]
@@ -40485,6 +40552,23 @@
         "2693": {
           "name": "Electric",
           "proto": "SILVALLY_ELECTRIC",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Electric"
+          ],
           "types": [
             "Electric"
           ]
@@ -40492,6 +40576,23 @@
         "2694": {
           "name": "Fairy",
           "proto": "SILVALLY_FAIRY",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Fairy"
+          ],
           "types": [
             "Fairy"
           ]
@@ -40499,6 +40600,23 @@
         "2695": {
           "name": "Fighting",
           "proto": "SILVALLY_FIGHTING",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Fighting"
+          ],
           "types": [
             "Fighting"
           ]
@@ -40506,6 +40624,23 @@
         "2696": {
           "name": "Fire",
           "proto": "SILVALLY_FIRE",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Fire"
+          ],
           "types": [
             "Fire"
           ]
@@ -40513,6 +40648,23 @@
         "2697": {
           "name": "Flying",
           "proto": "SILVALLY_FLYING",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Flying"
+          ],
           "types": [
             "Flying"
           ]
@@ -40520,6 +40672,23 @@
         "2698": {
           "name": "Ghost",
           "proto": "SILVALLY_GHOST",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Ghost"
+          ],
           "types": [
             "Ghost"
           ]
@@ -40527,6 +40696,23 @@
         "2699": {
           "name": "Grass",
           "proto": "SILVALLY_GRASS",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Grass"
+          ],
           "types": [
             "Grass"
           ]
@@ -40534,6 +40720,23 @@
         "2700": {
           "name": "Ground",
           "proto": "SILVALLY_GROUND",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Ground"
+          ],
           "types": [
             "Ground"
           ]
@@ -40541,6 +40744,23 @@
         "2701": {
           "name": "Ice",
           "proto": "SILVALLY_ICE",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Ice"
+          ],
           "types": [
             "Ice"
           ]
@@ -40548,6 +40768,23 @@
         "2702": {
           "name": "Poison",
           "proto": "SILVALLY_POISON",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Poison"
+          ],
           "types": [
             "Poison"
           ]
@@ -40555,6 +40792,23 @@
         "2703": {
           "name": "Psychic",
           "proto": "SILVALLY_PSYCHIC",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Psychic"
+          ],
           "types": [
             "Psychic"
           ]
@@ -40562,6 +40816,23 @@
         "2704": {
           "name": "Rock",
           "proto": "SILVALLY_ROCK",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Rock"
+          ],
           "types": [
             "Rock"
           ]
@@ -40569,6 +40840,23 @@
         "2705": {
           "name": "Steel",
           "proto": "SILVALLY_STEEL",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Steel"
+          ],
           "types": [
             "Steel"
           ]
@@ -40576,6 +40864,23 @@
         "2706": {
           "name": "Water",
           "proto": "SILVALLY_WATER",
+          "charged_moves": [
+            "Flamethrower",
+            "Ice Beam",
+            "Aerial Ace",
+            "Poison Fang",
+            "Rock Slide",
+            "Shadow Ball",
+            "Iron Head",
+            "Thunderbolt",
+            "Dragon Claw",
+            "X Scissor",
+            "Crunch",
+            "Surf",
+            "Tri Attack",
+            "Psychic Fangs",
+            "Multi Attack Water"
+          ],
           "types": [
             "Water"
           ]
