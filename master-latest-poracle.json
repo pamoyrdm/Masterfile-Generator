@@ -5925,7 +5925,8 @@
           "id": 0,
           "candyCost": 100,
           "questRequirement": {
-            "target": 30
+            "target": 30,
+            "i18n": "Defeat {{amount}} Psychic- or Ghost-type Pokémon"
           }
         }
       ]
@@ -5956,7 +5957,8 @@
           "id": 3290,
           "candyCost": 100,
           "questRequirement": {
-            "target": 30
+            "target": 30,
+            "i18n": "Defeat {{amount}} Psychic- or Ghost-type Pokémon"
           }
         }
       ]
@@ -6202,7 +6204,7 @@
           "evoId": 186,
           "id": 244,
           "candyCost": 100,
-          "itemRequirement": "Kings Rock"
+          "itemRequirement": "King's Rock"
         }
       ]
     },
@@ -6236,7 +6238,7 @@
           "evoId": 186,
           "id": 244,
           "candyCost": 100,
-          "itemRequirement": "Kings Rock"
+          "itemRequirement": "King's Rock"
         }
       ]
     },
@@ -7436,7 +7438,7 @@
           "evoId": 199,
           "id": 1238,
           "candyCost": 50,
-          "itemRequirement": "Kings Rock"
+          "itemRequirement": "King's Rock"
         }
       ]
     },
@@ -7474,7 +7476,7 @@
           "evoId": 199,
           "id": 1238,
           "candyCost": 50,
-          "itemRequirement": "Kings Rock"
+          "itemRequirement": "King's Rock"
         }
       ]
     },
@@ -7504,7 +7506,8 @@
           "id": 2583,
           "candyCost": 50,
           "questRequirement": {
-            "target": 30
+            "target": 30,
+            "i18n": "Catch {{amount}} Poison-type Pokémon"
           }
         },
         {
@@ -7512,7 +7515,8 @@
           "id": 2584,
           "candyCost": 50,
           "questRequirement": {
-            "target": 30
+            "target": 30,
+            "i18n": "Catch {{amount}} Psychic-type Pokémon"
           }
         }
       ]
@@ -7551,7 +7555,7 @@
           "evoId": 199,
           "id": 2734,
           "candyCost": 50,
-          "itemRequirement": "Kings Rock"
+          "itemRequirement": "King's Rock"
         }
       ]
     },
@@ -7820,7 +7824,7 @@
       ]
     },
     "83_0": {
-      "name": "Farfetchd",
+      "name": "Farfetch'd",
       "id": 83,
       "types": [
         {
@@ -7845,7 +7849,7 @@
       "thirdMoveCandy": 50
     },
     "83_1023": {
-      "name": "Farfetchd",
+      "name": "Farfetch'd",
       "id": 83,
       "types": [
         {
@@ -7870,7 +7874,7 @@
       "thirdMoveCandy": 50
     },
     "83_2338": {
-      "name": "Farfetchd",
+      "name": "Farfetch'd",
       "id": 83,
       "types": [
         {
@@ -7895,7 +7899,8 @@
           "id": 2510,
           "candyCost": 50,
           "questRequirement": {
-            "target": 10
+            "target": 10,
+            "i18n": "Make {{amount}} Excellent Throws"
           }
         }
       ]
@@ -9455,7 +9460,7 @@
           "evoId": 463,
           "id": 0,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -9484,7 +9489,7 @@
           "evoId": 463,
           "id": 1820,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -9714,7 +9719,7 @@
           "evoId": 464,
           "id": 852,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -9747,7 +9752,7 @@
           "evoId": 464,
           "id": 852,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -9832,7 +9837,7 @@
           "evoId": 465,
           "id": 1823,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -9861,7 +9866,7 @@
           "evoId": 465,
           "id": 1823,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -9890,7 +9895,7 @@
           "evoId": 465,
           "id": 3373,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -10321,7 +10326,7 @@
       ]
     },
     "122_0": {
-      "name": "Mr Mime",
+      "name": "Mr. Mime",
       "id": 122,
       "types": [
         {
@@ -10346,7 +10351,7 @@
       "thirdMoveCandy": 75
     },
     "122_1080": {
-      "name": "Mr Mime",
+      "name": "Mr. Mime",
       "id": 122,
       "types": [
         {
@@ -10371,7 +10376,7 @@
       "thirdMoveCandy": 75
     },
     "122_2339": {
-      "name": "Mr Mime",
+      "name": "Mr. Mime",
       "id": 122,
       "types": [
         {
@@ -10551,7 +10556,7 @@
           "evoId": 466,
           "id": 643,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -10580,7 +10585,7 @@
           "evoId": 466,
           "id": 643,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -10609,7 +10614,7 @@
           "evoId": 467,
           "id": 637,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -10638,7 +10643,7 @@
           "evoId": 467,
           "id": 637,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -10780,7 +10785,7 @@
         }
       ],
       "form": {
-        "name": "Paldea Combat",
+        "name": "Combat Breed",
         "id": 3006
       },
       "stats": {
@@ -10805,7 +10810,7 @@
         }
       ],
       "form": {
-        "name": "Paldea Blaze",
+        "name": "Blaze Breed",
         "id": 3007
       },
       "stats": {
@@ -10830,7 +10835,7 @@
         }
       ],
       "form": {
-        "name": "Paldea Aqua",
+        "name": "Aqua Breed",
         "id": 3008
       },
       "stats": {
@@ -11193,7 +11198,8 @@
           "mustBeBuddy": true,
           "onlyDaytime": true,
           "questRequirement": {
-            "target": 10
+            "target": 10,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         },
         {
@@ -11203,7 +11209,8 @@
           "mustBeBuddy": true,
           "onlyNighttime": true,
           "questRequirement": {
-            "target": 10
+            "target": 10,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         },
         {
@@ -11221,7 +11228,8 @@
           "id": 3062,
           "candyCost": 25,
           "questRequirement": {
-            "target": 70
+            "target": 70,
+            "i18n": "Earn {{amount}} hearts with your buddy"
           }
         }
       ]
@@ -11269,7 +11277,8 @@
           "mustBeBuddy": true,
           "onlyDaytime": true,
           "questRequirement": {
-            "target": 10
+            "target": 10,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         },
         {
@@ -11279,7 +11288,8 @@
           "mustBeBuddy": true,
           "onlyNighttime": true,
           "questRequirement": {
-            "target": 10
+            "target": 10,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         },
         {
@@ -11297,7 +11307,8 @@
           "id": 3062,
           "candyCost": 25,
           "questRequirement": {
-            "target": 70
+            "target": 70,
+            "i18n": "Earn {{amount}} hearts with your buddy"
           }
         }
       ]
@@ -11495,7 +11506,7 @@
           "evoId": 233,
           "id": 680,
           "candyCost": 25,
-          "itemRequirement": "Up Grade"
+          "itemRequirement": "Upgrade"
         }
       ]
     },
@@ -11524,7 +11535,7 @@
           "evoId": 233,
           "id": 680,
           "candyCost": 25,
-          "itemRequirement": "Up Grade"
+          "itemRequirement": "Upgrade"
         }
       ]
     },
@@ -14078,7 +14089,7 @@
           "evoId": 468,
           "id": 0,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -14111,7 +14122,7 @@
           "evoId": 468,
           "id": 1826,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -14891,7 +14902,7 @@
           "evoId": 424,
           "id": 1742,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -14920,7 +14931,7 @@
           "evoId": 424,
           "id": 1742,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -15053,7 +15064,7 @@
           "evoId": 469,
           "id": 0,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -15086,7 +15097,7 @@
           "evoId": 469,
           "id": 1829,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -15423,7 +15434,7 @@
           "evoId": 430,
           "id": 858,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -15456,7 +15467,7 @@
           "evoId": 430,
           "id": 858,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -15585,7 +15596,7 @@
           "evoId": 429,
           "id": 0,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -15614,7 +15625,7 @@
           "evoId": 429,
           "id": 722,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -16547,7 +16558,7 @@
           "evoId": 472,
           "id": 806,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -16580,7 +16591,7 @@
           "evoId": 472,
           "id": 806,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -16836,7 +16847,8 @@
           "id": 0,
           "candyCost": 50,
           "questRequirement": {
-            "target": 10
+            "target": 10,
+            "i18n": "Win {{amount}} raids"
           }
         }
       ]
@@ -17068,7 +17080,7 @@
           "evoId": 461,
           "id": 800,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -17101,7 +17113,7 @@
           "evoId": 461,
           "id": 800,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -17136,7 +17148,8 @@
           "candyCost": 100,
           "onlyDaytime": true,
           "questRequirement": {
-            "target": 7
+            "target": 7,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
@@ -17452,7 +17465,7 @@
           "evoId": 473,
           "id": 1838,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -17485,7 +17498,7 @@
           "evoId": 473,
           "id": 1838,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -18214,7 +18227,7 @@
           "evoId": 474,
           "id": 683,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -18243,7 +18256,7 @@
           "evoId": 474,
           "id": 683,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -19185,7 +19198,7 @@
       "thirdMoveCandy": 100
     },
     "250_0": {
-      "name": "Ho Oh",
+      "name": "Ho-Oh",
       "id": 250,
       "types": [
         {
@@ -19210,7 +19223,7 @@
       "thirdMoveCandy": 100
     },
     "250_1343": {
-      "name": "Ho Oh",
+      "name": "Ho-Oh",
       "id": 250,
       "types": [
         {
@@ -19235,7 +19248,7 @@
       "thirdMoveCandy": 100
     },
     "250_2730": {
-      "name": "Ho Oh",
+      "name": "Ho-Oh",
       "id": 250,
       "types": [
         {
@@ -21129,7 +21142,7 @@
           "id": 301,
           "genderRequirement": 1,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -21168,7 +21181,7 @@
           "id": 301,
           "genderRequirement": 1,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -23139,7 +23152,7 @@
           "evoId": 407,
           "id": 0,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -23172,7 +23185,7 @@
           "evoId": 407,
           "id": 1691,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -25435,7 +25448,8 @@
           "id": 0,
           "candyCost": 100,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
@@ -25466,7 +25480,8 @@
           "id": 1583,
           "candyCost": 100,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
@@ -25863,7 +25878,7 @@
           "evoId": 477,
           "id": 920,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -25892,7 +25907,7 @@
           "evoId": 477,
           "id": 920,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -26221,7 +26236,7 @@
           "id": 0,
           "genderRequirement": 2,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -26256,7 +26271,7 @@
           "id": 1844,
           "genderRequirement": 2,
           "candyCost": 100,
-          "itemRequirement": "Gen4 Evolution Stone"
+          "itemRequirement": "Sinnoh Stone"
         }
       ]
     },
@@ -29346,7 +29361,7 @@
         }
       ],
       "form": {
-        "name": "Plant",
+        "name": "Plant Cloak",
         "id": 118
       },
       "stats": {
@@ -29381,7 +29396,7 @@
         }
       ],
       "form": {
-        "name": "Sandy",
+        "name": "Sandy Cloak",
         "id": 119
       },
       "stats": {
@@ -29416,7 +29431,7 @@
         }
       ],
       "form": {
-        "name": "Trash",
+        "name": "Trash Cloak",
         "id": 120
       },
       "stats": {
@@ -29501,7 +29516,7 @@
         }
       ],
       "form": {
-        "name": "Plant",
+        "name": "Plant Cloak",
         "id": 87
       },
       "stats": {
@@ -29526,7 +29541,7 @@
         }
       ],
       "form": {
-        "name": "Sandy",
+        "name": "Sandy Cloak",
         "id": 88
       },
       "stats": {
@@ -29551,7 +29566,7 @@
         }
       ],
       "form": {
-        "name": "Trash",
+        "name": "Trash Cloak",
         "id": 89
       },
       "stats": {
@@ -29990,7 +30005,7 @@
         }
       ],
       "form": {
-        "name": "Overcast",
+        "name": "Overcast Form",
         "id": 94
       },
       "stats": {
@@ -31046,7 +31061,8 @@
           "id": 0,
           "candyCost": 50,
           "questRequirement": {
-            "target": 15
+            "target": 15,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
@@ -31077,13 +31093,14 @@
           "id": 1202,
           "candyCost": 50,
           "questRequirement": {
-            "target": 15
+            "target": 15,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
     },
     "439_0": {
-      "name": "Mime Jr",
+      "name": "Mime Jr.",
       "id": 439,
       "types": [
         {
@@ -31111,7 +31128,8 @@
           "evoId": 122,
           "candyCost": 50,
           "questRequirement": {
-            "target": 15
+            "target": 15,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         },
         {
@@ -31122,7 +31140,7 @@
       ]
     },
     "439_1775": {
-      "name": "Mime Jr",
+      "name": "Mime Jr.",
       "id": 439,
       "types": [
         {
@@ -31150,7 +31168,8 @@
           "evoId": 122,
           "candyCost": 50,
           "questRequirement": {
-            "target": 15
+            "target": 15,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         },
         {
@@ -31186,7 +31205,8 @@
           "id": 1056,
           "candyCost": 25,
           "questRequirement": {
-            "target": 15
+            "target": 15,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
@@ -31217,7 +31237,8 @@
           "id": 1056,
           "candyCost": 25,
           "questRequirement": {
-            "target": 15
+            "target": 15,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
@@ -33050,7 +33071,7 @@
       "thirdMoveCandy": 50
     },
     "474_0": {
-      "name": "Porygon Z",
+      "name": "Porygon-Z",
       "id": 474,
       "types": [
         {
@@ -33071,7 +33092,7 @@
       "thirdMoveCandy": 50
     },
     "474_683": {
-      "name": "Porygon Z",
+      "name": "Porygon-Z",
       "id": 474,
       "types": [
         {
@@ -33413,7 +33434,7 @@
         }
       ],
       "form": {
-        "name": "Frost",
+        "name": "Frost Rotom",
         "id": 82
       },
       "stats": {
@@ -33438,7 +33459,7 @@
         }
       ],
       "form": {
-        "name": "Fan",
+        "name": "Fan Rotom",
         "id": 83
       },
       "stats": {
@@ -33463,7 +33484,7 @@
         }
       ],
       "form": {
-        "name": "Mow",
+        "name": "Mow Rotom",
         "id": 84
       },
       "stats": {
@@ -33488,7 +33509,7 @@
         }
       ],
       "form": {
-        "name": "Wash",
+        "name": "Wash Rotom",
         "id": 85
       },
       "stats": {
@@ -33513,7 +33534,7 @@
         }
       ],
       "form": {
-        "name": "Heat",
+        "name": "Heat Rotom",
         "id": 86
       },
       "stats": {
@@ -33714,7 +33735,7 @@
         }
       ],
       "form": {
-        "name": "Origin",
+        "name": "Origin Forme",
         "id": 2829
       },
       "stats": {
@@ -33789,7 +33810,7 @@
         }
       ],
       "form": {
-        "name": "Origin",
+        "name": "Origin Forme",
         "id": 2830
       },
       "stats": {
@@ -33953,7 +33974,7 @@
         }
       ],
       "form": {
-        "name": "Altered",
+        "name": "Altered Forme",
         "id": 90
       },
       "stats": {
@@ -33978,7 +33999,7 @@
         }
       ],
       "form": {
-        "name": "Origin",
+        "name": "Origin Forme",
         "id": 91
       },
       "stats": {
@@ -34239,7 +34260,7 @@
         }
       ],
       "form": {
-        "name": "Sky",
+        "name": "Sky Forme",
         "id": 92
       },
       "stats": {
@@ -34260,7 +34281,7 @@
         }
       ],
       "form": {
-        "name": "Land",
+        "name": "Land Forme",
         "id": 93
       },
       "stats": {
@@ -35649,7 +35670,7 @@
           "evoId": 512,
           "id": 0,
           "candyCost": 50,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -35678,7 +35699,7 @@
           "evoId": 512,
           "id": 1940,
           "candyCost": 50,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -35749,7 +35770,7 @@
           "evoId": 514,
           "id": 0,
           "candyCost": 50,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -35778,7 +35799,7 @@
           "evoId": 514,
           "id": 1946,
           "candyCost": 50,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -35849,7 +35870,7 @@
           "evoId": 516,
           "id": 0,
           "candyCost": 50,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -35878,7 +35899,7 @@
           "evoId": 516,
           "id": 1952,
           "candyCost": 50,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -35949,7 +35970,7 @@
           "evoId": 518,
           "id": 0,
           "candyCost": 50,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -35978,7 +35999,7 @@
           "evoId": 518,
           "id": 1958,
           "candyCost": 50,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -36486,7 +36507,8 @@
           "id": 0,
           "candyCost": 50,
           "questRequirement": {
-            "target": 1
+            "target": 1,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
@@ -36521,7 +36543,8 @@
           "id": 1988,
           "candyCost": 50,
           "questRequirement": {
-            "target": 1
+            "target": 1,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
@@ -37858,7 +37881,7 @@
         }
       ],
       "form": {
-        "name": "Red Striped",
+        "name": "Red-Striped",
         "id": 136
       },
       "stats": {
@@ -37879,7 +37902,7 @@
         }
       ],
       "form": {
-        "name": "Blue Striped",
+        "name": "Blue-Striped",
         "id": 137
       },
       "stats": {
@@ -37900,7 +37923,7 @@
         }
       ],
       "form": {
-        "name": "White Striped",
+        "name": "White-Striped",
         "id": 2804
       },
       "stats": {
@@ -38728,7 +38751,8 @@
           "id": 2516,
           "candyCost": 50,
           "questRequirement": {
-            "target": 10
+            "target": 10,
+            "i18n": "Win {{amount}} raids"
           }
         }
       ]
@@ -39282,7 +39306,7 @@
           "evoId": 573,
           "id": 0,
           "candyCost": 50,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -39311,7 +39335,7 @@
           "evoId": 573,
           "id": 2117,
           "candyCost": 50,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -39972,7 +39996,7 @@
         }
       ],
       "form": {
-        "name": "Spring",
+        "name": "Spring Form",
         "id": 585
       },
       "stats": {
@@ -40004,7 +40028,7 @@
         }
       ],
       "form": {
-        "name": "Summer",
+        "name": "Summer Form",
         "id": 586
       },
       "stats": {
@@ -40036,7 +40060,7 @@
         }
       ],
       "form": {
-        "name": "Autumn",
+        "name": "Autumn Form",
         "id": 587
       },
       "stats": {
@@ -40068,7 +40092,7 @@
         }
       ],
       "form": {
-        "name": "Winter",
+        "name": "Winter Form",
         "id": 588
       },
       "stats": {
@@ -40125,7 +40149,7 @@
         }
       ],
       "form": {
-        "name": "Spring",
+        "name": "Spring Form",
         "id": 589
       },
       "stats": {
@@ -40150,7 +40174,7 @@
         }
       ],
       "form": {
-        "name": "Summer",
+        "name": "Summer Form",
         "id": 590
       },
       "stats": {
@@ -40175,7 +40199,7 @@
         }
       ],
       "form": {
-        "name": "Autumn",
+        "name": "Autumn Form",
         "id": 591
       },
       "stats": {
@@ -40200,7 +40224,7 @@
         }
       ],
       "form": {
-        "name": "Winter",
+        "name": "Winter Form",
         "id": 592
       },
       "stats": {
@@ -41159,7 +41183,7 @@
           "evoId": 604,
           "id": 0,
           "candyCost": 100,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -41188,7 +41212,7 @@
           "evoId": 604,
           "id": 2204,
           "candyCost": 100,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -41447,7 +41471,7 @@
           "evoId": 609,
           "id": 0,
           "candyCost": 100,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -41480,7 +41504,7 @@
           "evoId": 609,
           "id": 2219,
           "candyCost": 100,
-          "itemRequirement": "Gen5 Evolution Stone"
+          "itemRequirement": "Unova Stone"
         }
       ]
     },
@@ -42464,7 +42488,8 @@
           "id": 0,
           "candyCost": 100,
           "questRequirement": {
-            "target": 15
+            "target": 15,
+            "i18n": "Defeat {{amount}} Dark- or Steel-type Raid Bosses"
           }
         }
       ]
@@ -42499,7 +42524,8 @@
           "id": 3293,
           "candyCost": 100,
           "questRequirement": {
-            "target": 15
+            "target": 15,
+            "i18n": "Defeat {{amount}} Dark- or Steel-type Raid Bosses"
           }
         }
       ]
@@ -43374,7 +43400,7 @@
         }
       ],
       "form": {
-        "name": "Incarnate",
+        "name": "Incarnate Forme",
         "id": 140
       },
       "stats": {
@@ -43395,7 +43421,7 @@
         }
       ],
       "form": {
-        "name": "Therian",
+        "name": "Therian Forme",
         "id": 141
       },
       "stats": {
@@ -43445,7 +43471,7 @@
         }
       ],
       "form": {
-        "name": "Incarnate",
+        "name": "Incarnate Forme",
         "id": 142
       },
       "stats": {
@@ -43470,7 +43496,7 @@
         }
       ],
       "form": {
-        "name": "Therian",
+        "name": "Therian Forme",
         "id": 143
       },
       "stats": {
@@ -43620,7 +43646,7 @@
         }
       ],
       "form": {
-        "name": "Incarnate",
+        "name": "Incarnate Forme",
         "id": 144
       },
       "stats": {
@@ -43645,7 +43671,7 @@
         }
       ],
       "form": {
-        "name": "Therian",
+        "name": "Therian Forme",
         "id": 145
       },
       "stats": {
@@ -43720,7 +43746,7 @@
         }
       ],
       "form": {
-        "name": "Black",
+        "name": "Black Kyurem",
         "id": 147
       },
       "stats": {
@@ -43745,7 +43771,7 @@
         }
       ],
       "form": {
-        "name": "White",
+        "name": "White Kyurem",
         "id": 148
       },
       "stats": {
@@ -43795,7 +43821,7 @@
         }
       ],
       "form": {
-        "name": "Ordinary",
+        "name": "Ordinary Form",
         "id": 149
       },
       "stats": {
@@ -43820,7 +43846,7 @@
         }
       ],
       "form": {
-        "name": "Resolute",
+        "name": "Resolute Form",
         "id": 150
       },
       "stats": {
@@ -43870,7 +43896,7 @@
         }
       ],
       "form": {
-        "name": "Aria",
+        "name": "Aria Forme",
         "id": 151
       },
       "stats": {
@@ -43895,7 +43921,7 @@
         }
       ],
       "form": {
-        "name": "Pirouette",
+        "name": "Pirouette Forme",
         "id": 152
       },
       "stats": {
@@ -45494,7 +45520,7 @@
         }
       ],
       "form": {
-        "name": "Sun",
+        "name": "Sunny",
         "id": 2763
       },
       "stats": {
@@ -46082,7 +46108,7 @@
         }
       ],
       "form": {
-        "name": "Sun",
+        "name": "Sunny",
         "id": 2783
       },
       "stats": {
@@ -46617,7 +46643,7 @@
         }
       ],
       "form": {
-        "name": "Sun",
+        "name": "Sunny",
         "id": 2612
       },
       "stats": {
@@ -46829,7 +46855,7 @@
       "thirdMoveCandy": 25
     },
     "669_0": {
-      "name": "Flabebe",
+      "name": "Flabébé",
       "id": 669,
       "types": [
         {
@@ -46857,7 +46883,7 @@
       ]
     },
     "669_2614": {
-      "name": "Flabebe",
+      "name": "Flabébé",
       "id": 669,
       "types": [
         {
@@ -46885,7 +46911,7 @@
       ]
     },
     "669_2615": {
-      "name": "Flabebe",
+      "name": "Flabébé",
       "id": 669,
       "types": [
         {
@@ -46894,7 +46920,7 @@
         }
       ],
       "form": {
-        "name": "Yellow",
+        "name": "Yellow Plumage",
         "id": 2615
       },
       "stats": {
@@ -46913,7 +46939,7 @@
       ]
     },
     "669_2616": {
-      "name": "Flabebe",
+      "name": "Flabébé",
       "id": 669,
       "types": [
         {
@@ -46941,7 +46967,7 @@
       ]
     },
     "669_2617": {
-      "name": "Flabebe",
+      "name": "Flabébé",
       "id": 669,
       "types": [
         {
@@ -46950,7 +46976,7 @@
         }
       ],
       "form": {
-        "name": "Blue",
+        "name": "Blue Plumage",
         "id": 2617
       },
       "stats": {
@@ -46969,7 +46995,7 @@
       ]
     },
     "669_2618": {
-      "name": "Flabebe",
+      "name": "Flabébé",
       "id": 669,
       "types": [
         {
@@ -47022,7 +47048,8 @@
           "id": 2624,
           "candyCost": 100,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Earn {{amount}} hearts with your buddy"
           }
         }
       ],
@@ -47064,7 +47091,8 @@
           "id": 2624,
           "candyCost": 100,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Earn {{amount}} hearts with your buddy"
           }
         }
       ]
@@ -47079,7 +47107,7 @@
         }
       ],
       "form": {
-        "name": "Yellow",
+        "name": "Yellow Plumage",
         "id": 2620
       },
       "stats": {
@@ -47095,7 +47123,8 @@
           "id": 2625,
           "candyCost": 100,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Earn {{amount}} hearts with your buddy"
           }
         }
       ]
@@ -47126,7 +47155,8 @@
           "id": 2626,
           "candyCost": 100,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Earn {{amount}} hearts with your buddy"
           }
         }
       ]
@@ -47141,7 +47171,7 @@
         }
       ],
       "form": {
-        "name": "Blue",
+        "name": "Blue Plumage",
         "id": 2622
       },
       "stats": {
@@ -47157,7 +47187,8 @@
           "id": 2627,
           "candyCost": 100,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Earn {{amount}} hearts with your buddy"
           }
         }
       ]
@@ -47188,7 +47219,8 @@
           "id": 2628,
           "candyCost": 100,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Earn {{amount}} hearts with your buddy"
           }
         }
       ]
@@ -47245,7 +47277,7 @@
         }
       ],
       "form": {
-        "name": "Yellow",
+        "name": "Yellow Plumage",
         "id": 2625
       },
       "stats": {
@@ -47287,7 +47319,7 @@
         }
       ],
       "form": {
-        "name": "Blue",
+        "name": "Blue Plumage",
         "id": 2627
       },
       "stats": {
@@ -47443,7 +47475,8 @@
           "id": 0,
           "candyCost": 50,
           "questRequirement": {
-            "target": 32
+            "target": 32,
+            "i18n": "Catch {{amount}} Dark-type Pokémon"
           }
         }
       ]
@@ -47474,7 +47507,8 @@
           "id": 3040,
           "candyCost": 50,
           "questRequirement": {
-            "target": 32
+            "target": 32,
+            "i18n": "Catch {{amount}} Dark-type Pokémon"
           }
         }
       ]
@@ -48144,7 +48178,8 @@
           "id": 0,
           "candyCost": 50,
           "questRequirement": {
-            "target": 1
+            "target": 1,
+            "i18n": "Use an Incense"
           }
         }
       ]
@@ -48175,7 +48210,8 @@
           "id": 3045,
           "candyCost": 50,
           "questRequirement": {
-            "target": 1
+            "target": 1,
+            "i18n": "Use an Incense"
           }
         }
       ]
@@ -48248,7 +48284,8 @@
           "id": 0,
           "candyCost": 50,
           "questRequirement": {
-            "target": 25
+            "target": 25,
+            "i18n": "Give your buddy {{amount}} treats"
           }
         }
       ]
@@ -48279,7 +48316,8 @@
           "id": 3047,
           "candyCost": 50,
           "questRequirement": {
-            "target": 25
+            "target": 25,
+            "i18n": "Give your buddy {{amount}} treats"
           }
         }
       ]
@@ -50516,7 +50554,7 @@
         {
           "evoId": 718,
           "id": 2592,
-          "itemRequirement": "Beans"
+          "itemRequirement": "Zygarde Cell"
         }
       ],
       "tempEvolutions": [
@@ -50559,7 +50597,7 @@
         {
           "evoId": 718,
           "id": 2592,
-          "itemRequirement": "Beans"
+          "itemRequirement": "Zygarde Cell"
         }
       ]
     },
@@ -50591,7 +50629,7 @@
         {
           "evoId": 718,
           "id": 2593,
-          "itemRequirement": "Beans"
+          "itemRequirement": "Zygarde Cell"
         }
       ]
     },
@@ -52076,7 +52114,7 @@
         }
       ],
       "form": {
-        "name": "Baile",
+        "name": "Baile Style",
         "id": 2679
       },
       "stats": {
@@ -52101,7 +52139,7 @@
         }
       ],
       "form": {
-        "name": "Pompom",
+        "name": "Pom-Pom Style",
         "id": 2680
       },
       "stats": {
@@ -52126,7 +52164,7 @@
         }
       ],
       "form": {
-        "name": "Pau",
+        "name": "Pa’u Style",
         "id": 2681
       },
       "stats": {
@@ -52151,7 +52189,7 @@
         }
       ],
       "form": {
-        "name": "Sensu",
+        "name": "Sensu Style",
         "id": 2683
       },
       "stats": {
@@ -52321,7 +52359,7 @@
         }
       ],
       "form": {
-        "name": "Dusk",
+        "name": "Dusk Form",
         "id": 2737
       },
       "stats": {
@@ -52405,7 +52443,7 @@
         }
       ],
       "form": {
-        "name": "Midday",
+        "name": "Midday Form",
         "id": 2684
       },
       "stats": {
@@ -52426,7 +52464,7 @@
         }
       ],
       "form": {
-        "name": "Midnight",
+        "name": "Midnight Form",
         "id": 2685
       },
       "stats": {
@@ -52447,7 +52485,7 @@
         }
       ],
       "form": {
-        "name": "Dusk",
+        "name": "Dusk Form",
         "id": 2686
       },
       "stats": {
@@ -52489,7 +52527,7 @@
         }
       ],
       "form": {
-        "name": "Solo",
+        "name": "Solo Form",
         "id": 2687
       },
       "stats": {
@@ -52510,7 +52548,7 @@
         }
       ],
       "form": {
-        "name": "School",
+        "name": "School Form",
         "id": 2688
       },
       "stats": {
@@ -53980,7 +54018,7 @@
       "thirdMoveCandy": 75
     },
     "772_0": {
-      "name": "Type Null",
+      "name": "Type: Null",
       "id": 772,
       "types": [
         {
@@ -54005,13 +54043,14 @@
           "id": 2689,
           "candyCost": 50,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Earn {{amount}} hearts with your buddy"
           }
         }
       ]
     },
     "772_3120": {
-      "name": "Type Null",
+      "name": "Type: Null",
       "id": 772,
       "types": [
         {
@@ -54036,7 +54075,8 @@
           "id": 2689,
           "candyCost": 50,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Earn {{amount}} hearts with your buddy"
           }
         }
       ]
@@ -54504,7 +54544,7 @@
         }
       ],
       "form": {
-        "name": "Blue",
+        "name": "Blue Plumage",
         "id": 2708
       },
       "stats": {
@@ -54529,7 +54569,7 @@
         }
       ],
       "form": {
-        "name": "Green",
+        "name": "Green Plumage",
         "id": 2709
       },
       "stats": {
@@ -54654,7 +54694,7 @@
         }
       ],
       "form": {
-        "name": "Yellow",
+        "name": "Yellow Plumage",
         "id": 2714
       },
       "stats": {
@@ -54829,7 +54869,7 @@
         }
       ],
       "form": {
-        "name": "Meteor",
+        "name": "Meteor Form",
         "id": 3380
       },
       "stats": {
@@ -55021,7 +55061,7 @@
         }
       ],
       "form": {
-        "name": "Busted",
+        "name": "Busted Form",
         "id": 2715
       },
       "stats": {
@@ -55046,7 +55086,7 @@
         }
       ],
       "form": {
-        "name": "Disguised",
+        "name": "Disguised Form",
         "id": 2716
       },
       "stats": {
@@ -55230,7 +55270,7 @@
       "thirdMoveCandy": 50
     },
     "782_0": {
-      "name": "Jangmo O",
+      "name": "Jangmo-o",
       "id": 782,
       "types": [
         {
@@ -55258,7 +55298,7 @@
       ]
     },
     "782_3127": {
-      "name": "Jangmo O",
+      "name": "Jangmo-o",
       "id": 782,
       "types": [
         {
@@ -55286,7 +55326,7 @@
       ]
     },
     "783_0": {
-      "name": "Hakamo O",
+      "name": "Hakamo-o",
       "id": 783,
       "types": [
         {
@@ -55318,7 +55358,7 @@
       ]
     },
     "783_3128": {
-      "name": "Hakamo O",
+      "name": "Hakamo-o",
       "id": 783,
       "types": [
         {
@@ -55350,7 +55390,7 @@
       ]
     },
     "784_0": {
-      "name": "Kommo O",
+      "name": "Kommo-o",
       "id": 784,
       "types": [
         {
@@ -55375,7 +55415,7 @@
       "thirdMoveCandy": 75
     },
     "784_3129": {
-      "name": "Kommo O",
+      "name": "Kommo-o",
       "id": 784,
       "types": [
         {
@@ -56457,7 +56497,8 @@
           "id": 0,
           "candyCost": 200,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Catch {{amount}} Dragon-type Pokémon"
           }
         }
       ]
@@ -56488,7 +56529,8 @@
           "id": 3147,
           "candyCost": 200,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Catch {{amount}} Dragon-type Pokémon"
           }
         }
       ]
@@ -58394,19 +58436,19 @@
           "evoId": 841,
           "id": 3178,
           "candyCost": 200,
-          "itemRequirement": "Other Evolution Stone Maple B"
+          "itemRequirement": "Tart Apple"
         },
         {
           "evoId": 842,
           "id": 3179,
           "candyCost": 200,
-          "itemRequirement": "Other Evolution Stone Maple A"
+          "itemRequirement": "Sweet Apple"
         },
         {
           "evoId": 1011,
           "id": 3326,
           "candyCost": 200,
-          "itemRequirement": "Other Evolution Stone Maple C"
+          "itemRequirement": "Syrupy Apple"
         }
       ]
     },
@@ -58439,19 +58481,19 @@
           "evoId": 841,
           "id": 3178,
           "candyCost": 200,
-          "itemRequirement": "Other Evolution Stone Maple B"
+          "itemRequirement": "Tart Apple"
         },
         {
           "evoId": 842,
           "id": 3179,
           "candyCost": 200,
-          "itemRequirement": "Other Evolution Stone Maple A"
+          "itemRequirement": "Sweet Apple"
         },
         {
           "evoId": 1011,
           "id": 3326,
           "candyCost": 200,
-          "itemRequirement": "Other Evolution Stone Maple C"
+          "itemRequirement": "Syrupy Apple"
         }
       ]
     },
@@ -58717,7 +58759,7 @@
         }
       ],
       "form": {
-        "name": "Gulping",
+        "name": "Gulping Form",
         "id": 3349
       },
       "stats": {
@@ -58742,7 +58784,7 @@
         }
       ],
       "form": {
-        "name": "Gorging",
+        "name": "Gorging Form",
         "id": 3350
       },
       "stats": {
@@ -58964,7 +59006,7 @@
         }
       ],
       "form": {
-        "name": "Low Key",
+        "name": "Low Key Form",
         "id": 2463
       },
       "stats": {
@@ -58989,7 +59031,7 @@
         }
       ],
       "form": {
-        "name": "Amped",
+        "name": "Amped Form",
         "id": 2464
       },
       "stats": {
@@ -59250,7 +59292,7 @@
         }
       ],
       "form": {
-        "name": "Phony",
+        "name": "Phony Form",
         "id": 2477
       },
       "stats": {
@@ -59278,7 +59320,7 @@
         }
       ],
       "form": {
-        "name": "Antique",
+        "name": "Antique Form",
         "id": 2478
       },
       "stats": {
@@ -59383,7 +59425,7 @@
         }
       ],
       "form": {
-        "name": "Phony",
+        "name": "Phony Form",
         "id": 2480
       },
       "stats": {
@@ -59404,7 +59446,7 @@
         }
       ],
       "form": {
-        "name": "Antique",
+        "name": "Antique Form",
         "id": 2481
       },
       "stats": {
@@ -59932,7 +59974,7 @@
       "thirdMoveCandy": 50
     },
     "865_0": {
-      "name": "Sirfetchd",
+      "name": "Sirfetch'd",
       "id": 865,
       "types": [
         {
@@ -59953,7 +59995,7 @@
       "thirdMoveCandy": 50
     },
     "865_2510": {
-      "name": "Sirfetchd",
+      "name": "Sirfetch'd",
       "id": 865,
       "types": [
         {
@@ -59974,7 +60016,7 @@
       "thirdMoveCandy": 50
     },
     "866_0": {
-      "name": "Mr Rime",
+      "name": "Mr. Rime",
       "id": 866,
       "types": [
         {
@@ -59999,7 +60041,7 @@
       "thirdMoveCandy": 75
     },
     "866_2513": {
-      "name": "Mr Rime",
+      "name": "Mr. Rime",
       "id": 866,
       "types": [
         {
@@ -60361,7 +60403,8 @@
           "candyCost": 400,
           "onlyNighttime": true,
           "questRequirement": {
-            "target": 10
+            "target": 10,
+            "i18n": "Earn {{amount}} hearts with your buddy"
           }
         }
       ]
@@ -60397,7 +60440,8 @@
           "candyCost": 400,
           "onlyNighttime": true,
           "questRequirement": {
-            "target": 10
+            "target": 10,
+            "i18n": "Earn {{amount}} hearts with your buddy"
           }
         }
       ]
@@ -60525,7 +60569,7 @@
         }
       ],
       "form": {
-        "name": "Ice",
+        "name": "Ice Face",
         "id": 2540
       },
       "stats": {
@@ -60546,7 +60590,7 @@
         }
       ],
       "form": {
-        "name": "Noice",
+        "name": "Noice Face",
         "id": 2541
       },
       "stats": {
@@ -61482,7 +61526,8 @@
           "id": 2723,
           "candyCost": 200,
           "questRequirement": {
-            "target": 30
+            "target": 30,
+            "i18n": "Defeat {{amount}} Dark-type Pokémon in raids or Max Battles"
           }
         },
         {
@@ -61490,7 +61535,8 @@
           "id": 2724,
           "candyCost": 200,
           "questRequirement": {
-            "target": 30
+            "target": 30,
+            "i18n": "Defeat {{amount}} Water-type Pokémon in raids or Max Battles"
           }
         }
       ]
@@ -61521,7 +61567,8 @@
           "id": 2723,
           "candyCost": 200,
           "questRequirement": {
-            "target": 30
+            "target": 30,
+            "i18n": "Defeat {{amount}} Dark-type Pokémon in raids or Max Battles"
           }
         },
         {
@@ -61529,7 +61576,8 @@
           "id": 2724,
           "candyCost": 200,
           "questRequirement": {
-            "target": 30
+            "target": 30,
+            "i18n": "Defeat {{amount}} Water-type Pokémon in raids or Max Battles"
           }
         }
       ]
@@ -61569,7 +61617,7 @@
         }
       ],
       "form": {
-        "name": "Single Strike",
+        "name": "Single Strike Style",
         "id": 2723
       },
       "stats": {
@@ -61594,7 +61642,7 @@
         }
       ],
       "form": {
-        "name": "Rapid Strike",
+        "name": "Rapid Strike Style",
         "id": 2724
       },
       "stats": {
@@ -62281,7 +62329,7 @@
         }
       ],
       "form": {
-        "name": "Incarnate",
+        "name": "Incarnate Forme",
         "id": 2802
       },
       "stats": {
@@ -62306,7 +62354,7 @@
         }
       ],
       "form": {
-        "name": "Therian",
+        "name": "Therian Forme",
         "id": 2803
       },
       "stats": {
@@ -63226,7 +63274,8 @@
           "id": 0,
           "candyCost": 100,
           "questRequirement": {
-            "target": 25
+            "target": 25,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
@@ -63261,7 +63310,8 @@
           "id": 3238,
           "candyCost": 100,
           "questRequirement": {
-            "target": 25
+            "target": 25,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
@@ -63760,7 +63810,7 @@
         }
       ],
       "form": {
-        "name": "Green",
+        "name": "Green Plumage",
         "id": 2985
       },
       "stats": {
@@ -63785,7 +63835,7 @@
         }
       ],
       "form": {
-        "name": "Blue",
+        "name": "Blue Plumage",
         "id": 2986
       },
       "stats": {
@@ -63810,7 +63860,7 @@
         }
       ],
       "form": {
-        "name": "Yellow",
+        "name": "Yellow Plumage",
         "id": 2987
       },
       "stats": {
@@ -64026,7 +64076,8 @@
           "id": 0,
           "candyCost": 50,
           "questRequirement": {
-            "target": 30
+            "target": 30,
+            "i18n": "Defeat {{amount}} Psychic-type Pokémon"
           }
         },
         {
@@ -64034,7 +64085,8 @@
           "id": 0,
           "candyCost": 50,
           "questRequirement": {
-            "target": 30
+            "target": 30,
+            "i18n": "Defeat {{amount}} Ghost-type Pokémon"
           }
         }
       ]
@@ -64065,7 +64117,8 @@
           "id": 3249,
           "candyCost": 50,
           "questRequirement": {
-            "target": 30
+            "target": 30,
+            "i18n": "Defeat {{amount}} Psychic-type Pokémon"
           }
         },
         {
@@ -64073,7 +64126,8 @@
           "id": 3250,
           "candyCost": 50,
           "questRequirement": {
-            "target": 30
+            "target": 30,
+            "i18n": "Defeat {{amount}} Ghost-type Pokémon"
           }
         }
       ]
@@ -64632,7 +64686,8 @@
           "id": 0,
           "candyCost": 50,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
@@ -64667,7 +64722,8 @@
           "id": 3260,
           "candyCost": 50,
           "questRequirement": {
-            "target": 20
+            "target": 20,
+            "i18n": "Walk {{amount}} km with your buddy"
           }
         }
       ]
@@ -65623,7 +65679,7 @@
         }
       ],
       "form": {
-        "name": "Zero",
+        "name": "Zero Form",
         "id": 2989
       },
       "stats": {
@@ -66385,7 +66441,7 @@
         }
       ],
       "form": {
-        "name": "Curly",
+        "name": "Curly Form",
         "id": 2991
       },
       "stats": {
@@ -66410,7 +66466,7 @@
         }
       ],
       "form": {
-        "name": "Droopy",
+        "name": "Droopy Form",
         "id": 2992
       },
       "stats": {
@@ -66435,7 +66491,7 @@
         }
       ],
       "form": {
-        "name": "Stretchy",
+        "name": "Stretchy Form",
         "id": 2993
       },
       "stats": {
@@ -66652,7 +66708,7 @@
         }
       ],
       "form": {
-        "name": "Two",
+        "name": "Two-Segment Form",
         "id": 2994
       },
       "stats": {
@@ -66673,7 +66729,7 @@
         }
       ],
       "form": {
-        "name": "Three",
+        "name": "Three-Segment Form",
         "id": 2995
       },
       "stats": {
@@ -66735,7 +66791,7 @@
       "thirdMoveCandy": 75
     },
     "984_0": {
-      "name": "Greattusk",
+      "name": "Great Tusk",
       "stats": {
         "baseAttack": 249,
         "baseDefense": 209,
@@ -66760,7 +66816,7 @@
       "thirdMoveCandy": 100
     },
     "984_3294": {
-      "name": "Greattusk",
+      "name": "Great Tusk",
       "stats": {
         "baseAttack": 249,
         "baseDefense": 209,
@@ -66785,7 +66841,7 @@
       "thirdMoveCandy": 100
     },
     "985_0": {
-      "name": "Screamtail",
+      "name": "Scream Tail",
       "stats": {
         "baseAttack": 139,
         "baseDefense": 234,
@@ -66810,7 +66866,7 @@
       "thirdMoveCandy": 100
     },
     "985_3295": {
-      "name": "Screamtail",
+      "name": "Scream Tail",
       "stats": {
         "baseAttack": 139,
         "baseDefense": 234,
@@ -66835,7 +66891,7 @@
       "thirdMoveCandy": 100
     },
     "986_0": {
-      "name": "Brutebonnet",
+      "name": "Brute Bonnet",
       "stats": {
         "baseAttack": 232,
         "baseDefense": 190,
@@ -66860,7 +66916,7 @@
       "thirdMoveCandy": 100
     },
     "986_3296": {
-      "name": "Brutebonnet",
+      "name": "Brute Bonnet",
       "stats": {
         "baseAttack": 232,
         "baseDefense": 190,
@@ -66885,7 +66941,7 @@
       "thirdMoveCandy": 100
     },
     "987_0": {
-      "name": "Fluttermane",
+      "name": "Flutter Mane",
       "stats": {
         "baseAttack": 280,
         "baseDefense": 235,
@@ -66910,7 +66966,7 @@
       "thirdMoveCandy": 100
     },
     "987_3297": {
-      "name": "Fluttermane",
+      "name": "Flutter Mane",
       "stats": {
         "baseAttack": 280,
         "baseDefense": 235,
@@ -66935,7 +66991,7 @@
       "thirdMoveCandy": 100
     },
     "988_0": {
-      "name": "Slitherwing",
+      "name": "Slither Wing",
       "stats": {
         "baseAttack": 261,
         "baseDefense": 193,
@@ -66960,7 +67016,7 @@
       "thirdMoveCandy": 100
     },
     "988_3298": {
-      "name": "Slitherwing",
+      "name": "Slither Wing",
       "stats": {
         "baseAttack": 261,
         "baseDefense": 193,
@@ -66985,7 +67041,7 @@
       "thirdMoveCandy": 100
     },
     "989_0": {
-      "name": "Sandyshocks",
+      "name": "Sandy Shocks",
       "stats": {
         "baseAttack": 244,
         "baseDefense": 195,
@@ -67010,7 +67066,7 @@
       "thirdMoveCandy": 100
     },
     "989_3299": {
-      "name": "Sandyshocks",
+      "name": "Sandy Shocks",
       "stats": {
         "baseAttack": 244,
         "baseDefense": 195,
@@ -67035,7 +67091,7 @@
       "thirdMoveCandy": 100
     },
     "990_0": {
-      "name": "Irontreads",
+      "name": "Iron Treads",
       "stats": {
         "baseAttack": 227,
         "baseDefense": 216,
@@ -67060,7 +67116,7 @@
       "thirdMoveCandy": 100
     },
     "990_3300": {
-      "name": "Irontreads",
+      "name": "Iron Treads",
       "stats": {
         "baseAttack": 227,
         "baseDefense": 216,
@@ -67085,7 +67141,7 @@
       "thirdMoveCandy": 100
     },
     "991_0": {
-      "name": "Ironbundle",
+      "name": "Iron Bundle",
       "stats": {
         "baseAttack": 266,
         "baseDefense": 211,
@@ -67110,7 +67166,7 @@
       "thirdMoveCandy": 100
     },
     "991_3301": {
-      "name": "Ironbundle",
+      "name": "Iron Bundle",
       "stats": {
         "baseAttack": 266,
         "baseDefense": 211,
@@ -67135,7 +67191,7 @@
       "thirdMoveCandy": 100
     },
     "992_0": {
-      "name": "Ironhands",
+      "name": "Iron Hands",
       "stats": {
         "baseAttack": 245,
         "baseDefense": 177,
@@ -67160,7 +67216,7 @@
       "thirdMoveCandy": 100
     },
     "992_3302": {
-      "name": "Ironhands",
+      "name": "Iron Hands",
       "stats": {
         "baseAttack": 245,
         "baseDefense": 177,
@@ -67185,7 +67241,7 @@
       "thirdMoveCandy": 100
     },
     "993_0": {
-      "name": "Ironjugulis",
+      "name": "Iron Jugulis",
       "stats": {
         "baseAttack": 249,
         "baseDefense": 179,
@@ -67210,7 +67266,7 @@
       "thirdMoveCandy": 100
     },
     "993_3303": {
-      "name": "Ironjugulis",
+      "name": "Iron Jugulis",
       "stats": {
         "baseAttack": 249,
         "baseDefense": 179,
@@ -67235,7 +67291,7 @@
       "thirdMoveCandy": 100
     },
     "994_0": {
-      "name": "Ironmoth",
+      "name": "Iron Moth",
       "stats": {
         "baseAttack": 281,
         "baseDefense": 196,
@@ -67260,7 +67316,7 @@
       "thirdMoveCandy": 100
     },
     "994_3304": {
-      "name": "Ironmoth",
+      "name": "Iron Moth",
       "stats": {
         "baseAttack": 281,
         "baseDefense": 196,
@@ -67285,7 +67341,7 @@
       "thirdMoveCandy": 100
     },
     "995_0": {
-      "name": "Ironthorns",
+      "name": "Iron Thorns",
       "stats": {
         "baseAttack": 250,
         "baseDefense": 200,
@@ -67310,7 +67366,7 @@
       "thirdMoveCandy": 100
     },
     "995_3305": {
-      "name": "Ironthorns",
+      "name": "Iron Thorns",
       "stats": {
         "baseAttack": 250,
         "baseDefense": 200,
@@ -67558,7 +67614,7 @@
         {
           "evoId": 1000,
           "id": 0,
-          "itemRequirement": "Other Evolution Stone A"
+          "itemRequirement": "Gimmighoul Coins"
         }
       ]
     },
@@ -67586,7 +67642,7 @@
         {
           "evoId": 1000,
           "id": 0,
-          "itemRequirement": "Other Evolution Stone A"
+          "itemRequirement": "Gimmighoul Coins"
         }
       ]
     },
@@ -67683,7 +67739,7 @@
       "thirdMoveCandy": 25
     },
     "1001_0": {
-      "name": "Wochien",
+      "name": "Wo-Chien",
       "id": 1001,
       "types": [
         {
@@ -67708,7 +67764,7 @@
       "thirdMoveCandy": 100
     },
     "1001_3309": {
-      "name": "Wochien",
+      "name": "Wo-Chien",
       "id": 1001,
       "types": [
         {
@@ -67733,7 +67789,7 @@
       "thirdMoveCandy": 100
     },
     "1002_0": {
-      "name": "Chienpao",
+      "name": "Chien-Pao",
       "id": 1002,
       "types": [
         {
@@ -67758,7 +67814,7 @@
       "thirdMoveCandy": 100
     },
     "1002_3310": {
-      "name": "Chienpao",
+      "name": "Chien-Pao",
       "id": 1002,
       "types": [
         {
@@ -67783,7 +67839,7 @@
       "thirdMoveCandy": 100
     },
     "1003_0": {
-      "name": "Tinglu",
+      "name": "Ting-Lu",
       "id": 1003,
       "types": [
         {
@@ -67808,7 +67864,7 @@
       "thirdMoveCandy": 100
     },
     "1003_3311": {
-      "name": "Tinglu",
+      "name": "Ting-Lu",
       "id": 1003,
       "types": [
         {
@@ -67833,7 +67889,7 @@
       "thirdMoveCandy": 100
     },
     "1004_0": {
-      "name": "Chiyu",
+      "name": "Chi-Yu",
       "id": 1004,
       "types": [
         {
@@ -67858,7 +67914,7 @@
       "thirdMoveCandy": 100
     },
     "1004_3312": {
-      "name": "Chiyu",
+      "name": "Chi-Yu",
       "id": 1004,
       "types": [
         {
@@ -67883,7 +67939,7 @@
       "thirdMoveCandy": 100
     },
     "1005_0": {
-      "name": "Roaringmoon",
+      "name": "Roaring Moon",
       "stats": {
         "baseAttack": 280,
         "baseDefense": 196,
@@ -67908,7 +67964,7 @@
       "thirdMoveCandy": 100
     },
     "1005_3313": {
-      "name": "Roaringmoon",
+      "name": "Roaring Moon",
       "stats": {
         "baseAttack": 280,
         "baseDefense": 196,
@@ -67933,7 +67989,7 @@
       "thirdMoveCandy": 100
     },
     "1006_0": {
-      "name": "Ironvaliant",
+      "name": "Iron Valiant",
       "stats": {
         "baseAttack": 279,
         "baseDefense": 171,
@@ -67958,7 +68014,7 @@
       "thirdMoveCandy": 100
     },
     "1006_3314": {
-      "name": "Ironvaliant",
+      "name": "Iron Valiant",
       "stats": {
         "baseAttack": 279,
         "baseDefense": 171,
@@ -68021,7 +68077,7 @@
         }
       ],
       "form": {
-        "name": "Apex",
+        "name": "Apex Build",
         "id": 2996
       },
       "stats": {
@@ -68071,7 +68127,7 @@
         }
       ],
       "form": {
-        "name": "Ultimate",
+        "name": "Ultimate Mode",
         "id": 2997
       },
       "stats": {
@@ -68083,7 +68139,7 @@
       "thirdMoveCandy": 100
     },
     "1009_0": {
-      "name": "Walkingwake",
+      "name": "Walking Wake",
       "stats": {
         "baseAttack": 233,
         "baseDefense": 171,
@@ -68108,7 +68164,7 @@
       "thirdMoveCandy": 100
     },
     "1009_3324": {
-      "name": "Walkingwake",
+      "name": "Walking Wake",
       "stats": {
         "baseAttack": 233,
         "baseDefense": 171,
@@ -68133,7 +68189,7 @@
       "thirdMoveCandy": 100
     },
     "1010_0": {
-      "name": "Ironleaves",
+      "name": "Iron Leaves",
       "stats": {
         "baseAttack": 236,
         "baseDefense": 194,
@@ -68158,7 +68214,7 @@
       "thirdMoveCandy": 100
     },
     "1010_3325": {
-      "name": "Ironleaves",
+      "name": "Iron Leaves",
       "stats": {
         "baseAttack": 236,
         "baseDefense": 194,
@@ -68212,7 +68268,8 @@
           "id": 3331,
           "candyCost": 400,
           "questRequirement": {
-            "target": 7
+            "target": 7,
+            "i18n": "Catch {{amount}} Dragon-type Pokémon"
           }
         }
       ]
@@ -68247,7 +68304,8 @@
           "id": 3331,
           "candyCost": 400,
           "questRequirement": {
-            "target": 7
+            "target": 7,
+            "i18n": "Catch {{amount}} Dragon-type Pokémon"
           }
         }
       ]
@@ -68330,7 +68388,7 @@
         }
       ],
       "form": {
-        "name": "Artisan",
+        "name": "Artisan Form",
         "id": 2872
       },
       "stats": {
@@ -68412,7 +68470,7 @@
         }
       ],
       "form": {
-        "name": "Masterpiece",
+        "name": "Masterpiece Form",
         "id": 2874
       },
       "stats": {
@@ -68779,7 +68837,7 @@
       "thirdMoveCandy": 75
     },
     "1020_0": {
-      "name": "Gougingfire",
+      "name": "Gouging Fire",
       "stats": {
         "baseAttack": 205,
         "baseDefense": 208,
@@ -68804,7 +68862,7 @@
       "thirdMoveCandy": 100
     },
     "1020_3332": {
-      "name": "Gougingfire",
+      "name": "Gouging Fire",
       "stats": {
         "baseAttack": 205,
         "baseDefense": 208,
@@ -68829,7 +68887,7 @@
       "thirdMoveCandy": 100
     },
     "1021_0": {
-      "name": "Ragingbolt",
+      "name": "Raging Bolt",
       "stats": {
         "baseAttack": 235,
         "baseDefense": 165,
@@ -68854,7 +68912,7 @@
       "thirdMoveCandy": 100
     },
     "1021_3333": {
-      "name": "Ragingbolt",
+      "name": "Raging Bolt",
       "stats": {
         "baseAttack": 235,
         "baseDefense": 165,
@@ -68879,7 +68937,7 @@
       "thirdMoveCandy": 100
     },
     "1022_0": {
-      "name": "Ironboulder",
+      "name": "Iron Boulder",
       "stats": {
         "baseAttack": 227,
         "baseDefense": 195,
@@ -68904,7 +68962,7 @@
       "thirdMoveCandy": 100
     },
     "1022_3334": {
-      "name": "Ironboulder",
+      "name": "Iron Boulder",
       "stats": {
         "baseAttack": 227,
         "baseDefense": 195,
@@ -68929,7 +68987,7 @@
       "thirdMoveCandy": 100
     },
     "1023_0": {
-      "name": "Ironcrown",
+      "name": "Iron Crown",
       "stats": {
         "baseAttack": 221,
         "baseDefense": 200,
@@ -68954,7 +69012,7 @@
       "thirdMoveCandy": 100
     },
     "1023_3335": {
-      "name": "Ironcrown",
+      "name": "Iron Crown",
       "stats": {
         "baseAttack": 221,
         "baseDefense": 200,
@@ -70314,7 +70372,7 @@
   },
   "items": {
     "1": {
-      "name": "Poke Ball"
+      "name": "Poké Ball"
     },
     "2": {
       "name": "Great Ball"
@@ -70332,10 +70390,10 @@
       "name": "Beast Ball"
     },
     "7": {
-      "name": "Wild Ball"
+      "name": "GO Safari Ball"
     },
     "8": {
-      "name": "Wild Ball Premier"
+      "name": "GO Safari Ball"
     },
     "101": {
       "name": "Potion"
@@ -70359,52 +70417,52 @@
       "name": "Lucky Egg"
     },
     "302": {
-      "name": "Max Boost"
+      "name": "Max Mushroom"
     },
     "303": {
-      "name": "Lucky Friend Applicator"
+      "name": "Lucky Trinket"
     },
     "304": {
-      "name": "Single Stat Increase"
+      "name": "Silver Bottle Cap"
     },
     "305": {
-      "name": "Triple Stat Increase"
+      "name": "Gold Bottle Cap"
     },
     "401": {
-      "name": "Incense Ordinary"
+      "name": "Incense"
     },
     "405": {
-      "name": "Incense Beluga Box"
+      "name": "Mystery Box"
     },
     "406": {
-      "name": "Incense Daily Adventure"
+      "name": "Daily Adventure Incense"
     },
     "407": {
-      "name": "Incense Sparkly"
+      "name": "Coin Bag"
     },
     "408": {
-      "name": "Incense Day Bonus"
+      "name": "Sunsteel Strike"
     },
     "409": {
-      "name": "Incense Night Bonus"
+      "name": "Moongeist Beam"
     },
     "501": {
-      "name": "Troy Disk"
+      "name": "Lure Module"
     },
     "502": {
-      "name": "Troy Disk Glacial"
+      "name": "Glacial Lure Module"
     },
     "503": {
-      "name": "Troy Disk Mossy"
+      "name": "Mossy Lure Module"
     },
     "504": {
-      "name": "Troy Disk Magnetic"
+      "name": "Magnetic Lure Module"
     },
     "505": {
-      "name": "Troy Disk Rainy"
+      "name": "Rainy Lure Module"
     },
     "506": {
-      "name": "Troy Disk Sparkly"
+      "name": "Golden Lure Module"
     },
     "602": {
       "name": "X Attack"
@@ -70413,13 +70471,13 @@
       "name": "X Defense"
     },
     "604": {
-      "name": "X Miracle"
+      "name": "UNDEFINED"
     },
     "650": {
-      "name": "Beans"
+      "name": "Zygarde Cell"
     },
     "651": {
-      "name": "Breakfast"
+      "name": "Zygarde Cube"
     },
     "701": {
       "name": "Razz Berry"
@@ -70431,7 +70489,7 @@
       "name": "Nanab Berry"
     },
     "704": {
-      "name": "Wepar Berry"
+      "name": "Wepear Berry"
     },
     "705": {
       "name": "Pinap Berry"
@@ -70440,52 +70498,52 @@
       "name": "Golden Razz Berry"
     },
     "708": {
-      "name": "Golden Pinap Berry"
+      "name": "Silver Pinap Berry"
     },
     "709": {
       "name": "Poffin"
     },
     "801": {
-      "name": "Special Camera"
+      "name": "Camera"
     },
     "802": {
-      "name": "Sticker Inventory"
+      "name": "Stickers"
     },
     "803": {
-      "name": "Postcard Inventory"
+      "name": "Postcard Book"
     },
     "804": {
-      "name": "Soft Sfida"
+      "name": "Explorer Gadget"
     },
     "901": {
-      "name": "Incubator Basic Unlimited"
+      "name": "Incubator ∞"
     },
     "902": {
-      "name": "Incubator Basic"
+      "name": "Egg Incubator"
     },
     "903": {
-      "name": "Incubator Super"
+      "name": "Super Incubator"
     },
     "904": {
-      "name": "Incubator Timed"
+      "name": "Timed Incubator"
     },
     "905": {
       "name": "Incubator Special"
     },
     "1001": {
-      "name": "Pokemon Storage Upgrade"
+      "name": "Pokémon Storage"
     },
     "1002": {
-      "name": "Item Storage Upgrade"
+      "name": "Item Bag"
     },
     "1003": {
-      "name": "Postcard Storage Upgrade"
+      "name": "Postcard Pages"
     },
     "1101": {
       "name": "Sun Stone"
     },
     "1102": {
-      "name": "Kings Rock"
+      "name": "King's Rock"
     },
     "1103": {
       "name": "Metal Coat"
@@ -70494,166 +70552,166 @@
       "name": "Dragon Scale"
     },
     "1105": {
-      "name": "Up Grade"
+      "name": "Upgrade"
     },
     "1106": {
-      "name": "Gen4 Evolution Stone"
+      "name": "Sinnoh Stone"
     },
     "1107": {
-      "name": "Gen5 Evolution Stone"
+      "name": "Unova Stone"
     },
     "1150": {
-      "name": "Other Evolution Stone A"
+      "name": "Gimmighoul Coins"
     },
     "1151": {
-      "name": "Other Evolution Stone Maple A"
+      "name": "Sweet Apple"
     },
     "1152": {
-      "name": "Other Evolution Stone Maple B"
+      "name": "Tart Apple"
     },
     "1153": {
-      "name": "Resource Crowned Zacian"
+      "name": "Crowned Sword Energy"
     },
     "1154": {
-      "name": "Resource Crowned Zamazenta"
+      "name": "Crowned Shield Energy"
     },
     "1155": {
-      "name": "Other Evolution Stone Maple C"
+      "name": "Syrupy Apple"
     },
     "1201": {
-      "name": "Move Reroll Fast Attack"
+      "name": "Fast TM"
     },
     "1202": {
-      "name": "Move Reroll Special Attack"
+      "name": "Charged TM"
     },
     "1203": {
-      "name": "Move Reroll Elite Fast Attack"
+      "name": "Elite Fast TM"
     },
     "1204": {
-      "name": "Move Reroll Elite Special Attack"
+      "name": "Elite Charged TM"
     },
     "1250": {
-      "name": "Move Reroll Other Special Attack A"
+      "name": "Meteorite"
     },
     "1301": {
       "name": "Rare Candy"
     },
     "1302": {
-      "name": "XL Rare Candy"
+      "name": "Rare Candy XL"
     },
     "1401": {
-      "name": "Free Raid Ticket"
+      "name": "Raid Pass"
     },
     "1402": {
-      "name": "Paid Raid Ticket"
+      "name": "Premium Battle Pass"
     },
     "1404": {
       "name": "Star Piece"
     },
     "1405": {
-      "name": "Friend Gift Box"
+      "name": "Gift"
     },
     "1406": {
-      "name": "Team Change"
+      "name": "Team Medallion"
     },
     "1407": {
       "name": "Route Maker"
     },
     "1408": {
-      "name": "Remote Raid Ticket"
+      "name": "Remote Raid Pass"
     },
     "1410": {
-      "name": "Enhanced Currency"
+      "name": "Link Charge"
     },
     "1411": {
-      "name": "Enhanced Currency Holder"
+      "name": "Link Holder"
     },
     "1501": {
-      "name": "Leader Map Fragment"
+      "name": "Mysterious Component"
     },
     "1502": {
-      "name": "Leader Map"
+      "name": "Rocket Radar"
     },
     "1503": {
-      "name": "Giovanni Map"
+      "name": "Super Rocket Radar"
     },
     "1504": {
-      "name": "Shadow Gem Fragment"
+      "name": "Shadow Shard"
     },
     "1505": {
-      "name": "Shadow Gem"
+      "name": "Purified Gem"
     },
     "1506": {
-      "name": "Mp"
+      "name": "Max Particle"
     },
     "1507": {
-      "name": "Mp Replenish"
+      "name": "Max Particle Pack"
     },
     "1600": {
-      "name": "Global Event Ticket"
+      "name": "Ticket"
     },
     "1601": {
-      "name": "Event Ticket Pink"
+      "name": "Ticket"
     },
     "1602": {
-      "name": "Event Ticket Gray"
+      "name": "Ticket"
     },
     "1603": {
-      "name": "Global Event Ticket To Gift"
+      "name": "Ticket"
     },
     "1604": {
-      "name": "Event Ticket Pink To Gift"
+      "name": "Extra Ticket"
     },
     "1605": {
-      "name": "Event Ticket Gray To Gift"
+      "name": "Extra Ticket"
     },
     "1606": {
-      "name": "Battle Pass Ticket"
+      "name": "GO Battle League Timed Research Pass"
     },
     "1607": {
-      "name": "Evergreen Ticket"
+      "name": "Ticket"
     },
     "1608": {
       "name": "Evergreen Ticket To Gift"
     },
     "1610": {
-      "name": "Ticket City Safari 00"
+      "name": "Safari Ticket: Seoul"
     },
     "1611": {
-      "name": "Ticket City Safari 01"
+      "name": "Safari Ticket: Barcelona"
     },
     "1612": {
-      "name": "Ticket City Safari 02"
+      "name": "Safari Ticket: Mexico City"
     },
     "1614": {
       "name": "Ticket City Safari 04"
     },
     "1616": {
-      "name": "Event Ticket 02"
+      "name": "Ticket"
     },
     "1617": {
-      "name": "Event Ticket 03"
+      "name": "Ticket"
     },
     "1618": {
-      "name": "Event Ticket 04"
+      "name": "Ticket"
     },
     "1619": {
-      "name": "Event Ticket 05"
+      "name": "Ticket"
     },
     "1620": {
-      "name": "Event Ticket 06"
+      "name": "Ticket"
     },
     "1621": {
-      "name": "Event Ticket 07"
+      "name": "Ticket"
     },
     "1622": {
-      "name": "Event Ticket 08"
+      "name": "Ticket"
     },
     "1623": {
-      "name": "Event Ticket 09"
+      "name": "Ticket"
     },
     "1624": {
-      "name": "Event Ticket 10"
+      "name": "Ticket"
     },
     "1626": {
       "name": "Event Ticket 02 To Gift"
@@ -70683,61 +70741,61 @@
       "name": "Event Ticket 10 To Gift"
     },
     "2001": {
-      "name": "Event Pass Point Go Tour 01"
+      "name": "Pass Points"
     },
     "2002": {
-      "name": "Event Pass Point Go Tour 02"
+      "name": "Pass Points"
     },
     "2021": {
-      "name": "Event Pass Point Go Fest 01"
+      "name": "Pass Points"
     },
     "2022": {
-      "name": "Event Pass Point Go Fest 02"
+      "name": "Pass Points"
     },
     "2041": {
-      "name": "Event Pass Point Go Wild Area 01"
+      "name": "Pass Points"
     },
     "2042": {
-      "name": "Event Pass Point Go Wild Area 02"
+      "name": "Pass Points"
     },
     "2101": {
-      "name": "Event Pass Point Live Ops 01"
+      "name": "Pass Points"
     },
     "2102": {
-      "name": "Event Pass Point Live Ops 02"
+      "name": "Pass Points"
     },
     "2103": {
-      "name": "Event Pass Point Live Ops 03"
+      "name": "Pass Points"
     },
     "2104": {
-      "name": "Event Pass Point Live Ops 04"
+      "name": "Pass Points"
     },
     "2105": {
-      "name": "Event Pass Point Live Ops 05"
+      "name": "Pass Points"
     },
     "2106": {
-      "name": "Event Pass Point Live Ops 06"
+      "name": "Pass Points"
     },
     "2107": {
-      "name": "Event Pass Point Live Ops 07"
+      "name": "Pass Points"
     },
     "2108": {
-      "name": "Event Pass Point Live Ops 08"
+      "name": "Pass Points"
     },
     "2109": {
-      "name": "Event Pass Point Live Ops 09"
+      "name": "Pass Points"
     },
     "2110": {
-      "name": "Event Pass Point Live Ops 10"
+      "name": "Pass Points"
     },
     "2151": {
-      "name": "Event Pass Point Monthly 01"
+      "name": "Pass Points"
     },
     "2152": {
-      "name": "Event Pass Point Monthly 02"
+      "name": "Pass Points"
     },
     "2153": {
-      "name": "Event Pass Point Monthly 03"
+      "name": "Pass Points"
     },
     "2205": {
       "name": "Event Ticket S23 2026 01"
@@ -70926,7 +70984,7 @@
       "type": "Poison"
     },
     "20": {
-      "name": "Vice Grip",
+      "name": "Vise Grip",
       "type": "Normal"
     },
     "21": {
@@ -71170,7 +71228,7 @@
       "type": "Bug"
     },
     "100": {
-      "name": "X Scissor",
+      "name": "X-Scissor",
       "type": "Bug"
     },
     "101": {
@@ -71274,199 +71332,199 @@
       "type": "Normal"
     },
     "134": {
-      "name": "Scald Blastoise",
+      "name": "Scald",
       "type": "Water"
     },
     "135": {
-      "name": "Hydro Pump Blastoise",
+      "name": "Hydro Pump",
       "type": "Water"
     },
     "136": {
-      "name": "Wrap Green",
+      "name": "Wrap",
       "type": "Normal"
     },
     "137": {
-      "name": "Wrap Pink",
+      "name": "Wrap",
       "type": "Normal"
     },
     "200": {
-      "name": "Fury Cutter Fast",
+      "name": "Fury Cutter",
       "type": "Bug"
     },
     "201": {
-      "name": "Bug Bite Fast",
+      "name": "Bug Bite",
       "type": "Bug"
     },
     "202": {
-      "name": "Bite Fast",
+      "name": "Bite",
       "type": "Dark"
     },
     "203": {
-      "name": "Sucker Punch Fast",
+      "name": "Sucker Punch",
       "type": "Dark"
     },
     "204": {
-      "name": "Dragon Breath Fast",
+      "name": "Dragon Breath",
       "type": "Dragon"
     },
     "205": {
-      "name": "Thunder Shock Fast",
+      "name": "Thunder Shock",
       "type": "Electric"
     },
     "206": {
-      "name": "Spark Fast",
+      "name": "Spark",
       "type": "Electric"
     },
     "207": {
-      "name": "Low Kick Fast",
+      "name": "Low Kick",
       "type": "Fighting"
     },
     "208": {
-      "name": "Karate Chop Fast",
+      "name": "Karate Chop",
       "type": "Fighting"
     },
     "209": {
-      "name": "Ember Fast",
+      "name": "Ember",
       "type": "Fire"
     },
     "210": {
-      "name": "Wing Attack Fast",
+      "name": "Wing Attack",
       "type": "Flying"
     },
     "211": {
-      "name": "Peck Fast",
+      "name": "Peck",
       "type": "Flying"
     },
     "212": {
-      "name": "Lick Fast",
+      "name": "Lick",
       "type": "Ghost"
     },
     "213": {
-      "name": "Shadow Claw Fast",
+      "name": "Shadow Claw",
       "type": "Ghost"
     },
     "214": {
-      "name": "Vine Whip Fast",
+      "name": "Vine Whip",
       "type": "Grass"
     },
     "215": {
-      "name": "Razor Leaf Fast",
+      "name": "Razor Leaf",
       "type": "Grass"
     },
     "216": {
-      "name": "Mud Shot Fast",
+      "name": "Mud Shot",
       "type": "Ground"
     },
     "217": {
-      "name": "Ice Shard Fast",
+      "name": "Ice Shard",
       "type": "Ice"
     },
     "218": {
-      "name": "Frost Breath Fast",
+      "name": "Frost Breath",
       "type": "Ice"
     },
     "219": {
-      "name": "Quick Attack Fast",
+      "name": "Quick Attack",
       "type": "Normal"
     },
     "220": {
-      "name": "Scratch Fast",
+      "name": "Scratch",
       "type": "Normal"
     },
     "221": {
-      "name": "Tackle Fast",
+      "name": "Tackle",
       "type": "Normal"
     },
     "222": {
-      "name": "Pound Fast",
+      "name": "Pound",
       "type": "Normal"
     },
     "223": {
-      "name": "Cut Fast",
+      "name": "Cut",
       "type": "Normal"
     },
     "224": {
-      "name": "Poison Jab Fast",
+      "name": "Poison Jab",
       "type": "Poison"
     },
     "225": {
-      "name": "Acid Fast",
+      "name": "Acid",
       "type": "Poison"
     },
     "226": {
-      "name": "Psycho Cut Fast",
+      "name": "Psycho Cut",
       "type": "Psychic"
     },
     "227": {
-      "name": "Rock Throw Fast",
+      "name": "Rock Throw",
       "type": "Rock"
     },
     "228": {
-      "name": "Metal Claw Fast",
+      "name": "Metal Claw",
       "type": "Steel"
     },
     "229": {
-      "name": "Bullet Punch Fast",
+      "name": "Bullet Punch",
       "type": "Steel"
     },
     "230": {
-      "name": "Water Gun Fast",
+      "name": "Water Gun",
       "type": "Water"
     },
     "231": {
-      "name": "Splash Fast",
+      "name": "Splash",
       "type": "Water"
     },
     "232": {
-      "name": "Water Gun Fast Blastoise",
+      "name": "Water Gun",
       "type": "Water"
     },
     "233": {
-      "name": "Mud Slap Fast",
+      "name": "Mud-Slap",
       "type": "Ground"
     },
     "234": {
-      "name": "Zen Headbutt Fast",
+      "name": "Zen Headbutt",
       "type": "Psychic"
     },
     "235": {
-      "name": "Confusion Fast",
+      "name": "Confusion",
       "type": "Psychic"
     },
     "236": {
-      "name": "Poison Sting Fast",
+      "name": "Poison Sting",
       "type": "Poison"
     },
     "237": {
-      "name": "Bubble Fast",
+      "name": "Bubble",
       "type": "Water"
     },
     "238": {
-      "name": "Feint Attack Fast",
+      "name": "Feint Attack",
       "type": "Dark"
     },
     "239": {
-      "name": "Steel Wing Fast",
+      "name": "Steel Wing",
       "type": "Steel"
     },
     "240": {
-      "name": "Fire Fang Fast",
+      "name": "Fire Fang",
       "type": "Fire"
     },
     "241": {
-      "name": "Rock Smash Fast",
+      "name": "Rock Smash",
       "type": "Fighting"
     },
     "242": {
-      "name": "Transform Fast",
+      "name": "Transform",
       "type": "Normal"
     },
     "243": {
-      "name": "Counter Fast",
+      "name": "Counter",
       "type": "Fighting"
     },
     "244": {
-      "name": "Powder Snow Fast",
+      "name": "Powder Snow",
       "type": "Ice"
     },
     "245": {
@@ -71486,11 +71544,11 @@
       "type": "Ice"
     },
     "249": {
-      "name": "Charge Beam Fast",
+      "name": "Charge Beam",
       "type": "Electric"
     },
     "250": {
-      "name": "Volt Switch Fast",
+      "name": "Volt Switch",
       "type": "Electric"
     },
     "251": {
@@ -71502,7 +71560,7 @@
       "type": "Electric"
     },
     "253": {
-      "name": "Dragon Tail Fast",
+      "name": "Dragon Tail",
       "type": "Dragon"
     },
     "254": {
@@ -71510,7 +71568,7 @@
       "type": "Ice"
     },
     "255": {
-      "name": "Air Slash Fast",
+      "name": "Air Slash",
       "type": "Flying"
     },
     "256": {
@@ -71530,11 +71588,11 @@
       "type": "Rock"
     },
     "260": {
-      "name": "Infestation Fast",
+      "name": "Infestation",
       "type": "Bug"
     },
     "261": {
-      "name": "Struggle Bug Fast",
+      "name": "Struggle Bug",
       "type": "Bug"
     },
     "262": {
@@ -71542,11 +71600,11 @@
       "type": "Bug"
     },
     "263": {
-      "name": "Astonish Fast",
+      "name": "Astonish",
       "type": "Ghost"
     },
     "264": {
-      "name": "Hex Fast",
+      "name": "Hex",
       "type": "Ghost"
     },
     "265": {
@@ -71554,7 +71612,7 @@
       "type": "Ghost"
     },
     "266": {
-      "name": "Iron Tail Fast",
+      "name": "Iron Tail",
       "type": "Steel"
     },
     "267": {
@@ -71566,7 +71624,7 @@
       "type": "Steel"
     },
     "269": {
-      "name": "Fire Spin Fast",
+      "name": "Fire Spin",
       "type": "Fire"
     },
     "270": {
@@ -71574,7 +71632,7 @@
       "type": "Fire"
     },
     "271": {
-      "name": "Bullet Seed Fast",
+      "name": "Bullet Seed",
       "type": "Grass"
     },
     "272": {
@@ -71586,11 +71644,11 @@
       "type": "Grass"
     },
     "274": {
-      "name": "Extrasensory Fast",
+      "name": "Extrasensory",
       "type": "Psychic"
     },
     "275": {
-      "name": "Futuresight",
+      "name": "Future Sight",
       "type": "Psychic"
     },
     "276": {
@@ -71602,7 +71660,7 @@
       "type": "Dragon"
     },
     "278": {
-      "name": "Snarl Fast",
+      "name": "Snarl",
       "type": "Dark"
     },
     "279": {
@@ -71614,15 +71672,15 @@
       "type": "Dark"
     },
     "281": {
-      "name": "Hidden Power Fast",
+      "name": "Hidden Power",
       "type": "Normal"
     },
     "282": {
-      "name": "Take Down Fast",
+      "name": "Take Down",
       "type": "Normal"
     },
     "283": {
-      "name": "Waterfall Fast",
+      "name": "Waterfall",
       "type": "Water"
     },
     "284": {
@@ -71638,7 +71696,7 @@
       "type": "Steel"
     },
     "287": {
-      "name": "Yawn Fast",
+      "name": "Yawn",
       "type": "Normal"
     },
     "288": {
@@ -71654,23 +71712,23 @@
       "type": "Ground"
     },
     "291": {
-      "name": "Present Fast",
+      "name": "Present",
       "type": "Normal"
     },
     "292": {
-      "name": "Weather Ball Fire",
+      "name": "Weather Ball",
       "type": "Fire"
     },
     "293": {
-      "name": "Weather Ball Ice",
+      "name": "Weather Ball",
       "type": "Ice"
     },
     "294": {
-      "name": "Weather Ball Rock",
+      "name": "Weather Ball",
       "type": "Rock"
     },
     "295": {
-      "name": "Weather Ball Water",
+      "name": "Weather Ball",
       "type": "Water"
     },
     "296": {
@@ -71678,7 +71736,7 @@
       "type": "Grass"
     },
     "297": {
-      "name": "Smack Down Fast",
+      "name": "Smack Down",
       "type": "Rock"
     },
     "298": {
@@ -71730,7 +71788,7 @@
       "type": "Steel"
     },
     "310": {
-      "name": "Super Power",
+      "name": "Superpower",
       "type": "Fighting"
     },
     "311": {
@@ -71766,11 +71824,11 @@
       "type": "Water"
     },
     "319": {
-      "name": "Power Up Punch",
+      "name": "Power-Up Punch",
       "type": "Fighting"
     },
     "320": {
-      "name": "Charm Fast",
+      "name": "Charm",
       "type": "Fairy"
     },
     "321": {
@@ -71790,15 +71848,15 @@
       "type": "Psychic"
     },
     "325": {
-      "name": "Lock On Fast",
+      "name": "Lock-On",
       "type": "Normal"
     },
     "326": {
-      "name": "Thunder Fang Fast",
+      "name": "Thunder Fang",
       "type": "Electric"
     },
     "327": {
-      "name": "Ice Fang Fast",
+      "name": "Ice Fang",
       "type": "Ice"
     },
     "328": {
@@ -71834,23 +71892,23 @@
       "type": "Flying"
     },
     "336": {
-      "name": "Techno Blast Normal",
+      "name": "Techno Blast",
       "type": "Normal"
     },
     "337": {
-      "name": "Techno Blast Burn",
+      "name": "Techno Blast",
       "type": "Fire"
     },
     "338": {
-      "name": "Techno Blast Chill",
+      "name": "Techno Blast",
       "type": "Ice"
     },
     "339": {
-      "name": "Techno Blast Water",
+      "name": "Techno Blast",
       "type": "Water"
     },
     "340": {
-      "name": "Techno Blast Shock",
+      "name": "Techno Blast",
       "type": "Electric"
     },
     "341": {
@@ -71858,7 +71916,7 @@
       "type": "Flying"
     },
     "342": {
-      "name": "V Create",
+      "name": "V-create",
       "type": "Fire"
     },
     "343": {
@@ -71870,11 +71928,11 @@
       "type": "Normal"
     },
     "345": {
-      "name": "Gust Fast",
+      "name": "Gust",
       "type": "Flying"
     },
     "346": {
-      "name": "Incinerate Fast",
+      "name": "Incinerate",
       "type": "Fire"
     },
     "348": {
@@ -71882,11 +71940,11 @@
       "type": "Flying"
     },
     "350": {
-      "name": "Fairy Wind Fast",
+      "name": "Fairy Wind",
       "type": "Fairy"
     },
     "352": {
-      "name": "Weather Ball Normal",
+      "name": "Weather Ball",
       "type": "Normal"
     },
     "353": {
@@ -71894,11 +71952,11 @@
       "type": "Psychic"
     },
     "356": {
-      "name": "Double Kick Fast",
+      "name": "Double Kick",
       "type": "Fighting"
     },
     "357": {
-      "name": "Magical Leaf Fast",
+      "name": "Magical Leaf",
       "type": "Grass"
     },
     "358": {
@@ -71910,19 +71968,19 @@
       "type": "Ice"
     },
     "360": {
-      "name": "Aeroblast Plus",
+      "name": "Aeroblast+",
       "type": "Flying"
     },
     "361": {
-      "name": "Aeroblast Plus Plus",
+      "name": "Aeroblast++",
       "type": "Flying"
     },
     "362": {
-      "name": "Sacred Fire Plus",
+      "name": "Sacred Fire+",
       "type": "Fire"
     },
     "363": {
-      "name": "Sacred Fire Plus Plus",
+      "name": "Sacred Fire++",
       "type": "Fire"
     },
     "364": {
@@ -71942,7 +72000,7 @@
       "type": "Dark"
     },
     "368": {
-      "name": "Rollout Fast",
+      "name": "Rollout",
       "type": "Rock"
     },
     "369": {
@@ -71962,7 +72020,7 @@
       "type": "Rock"
     },
     "373": {
-      "name": "Water Shuriken Fast",
+      "name": "Water Shuriken",
       "type": "Water"
     },
     "374": {
@@ -72010,7 +72068,7 @@
       "type": "Flying"
     },
     "385": {
-      "name": "Leafage Fast",
+      "name": "Leafage",
       "type": "Grass"
     },
     "386": {
@@ -72018,7 +72076,7 @@
       "type": "Fire"
     },
     "387": {
-      "name": "Geomancy Fast",
+      "name": "Geomancy",
       "type": "Fairy"
     },
     "388": {
@@ -72030,7 +72088,7 @@
       "type": "Flying"
     },
     "390": {
-      "name": "Natures Madness",
+      "name": "Nature’s Madness",
       "type": "Fairy"
     },
     "391": {
@@ -72046,7 +72104,7 @@
       "type": "Ground"
     },
     "394": {
-      "name": "Roar Of Time",
+      "name": "Roar of Time",
       "type": "Dragon"
     },
     "395": {
@@ -72074,15 +72132,15 @@
       "type": "Dark"
     },
     "401": {
-      "name": "Psywave Fast",
+      "name": "Psywave",
       "type": "Psychic"
     },
     "402": {
-      "name": "Metal Sound Fast",
+      "name": "Metal Sound",
       "type": "Steel"
     },
     "403": {
-      "name": "Sand Attack Fast",
+      "name": "Sand Attack",
       "type": "Ground"
     },
     "404": {
@@ -72094,11 +72152,11 @@
       "type": "Ghost"
     },
     "406": {
-      "name": "Aura Wheel Electric",
+      "name": "Aura Wheel",
       "type": "Electric"
     },
     "407": {
-      "name": "Aura Wheel Dark",
+      "name": "Aura Wheel",
       "type": "Dark"
     },
     "408": {
@@ -72106,207 +72164,207 @@
       "type": "Fighting"
     },
     "409": {
-      "name": "Vn Bm 001",
+      "name": "Max Flare",
       "type": "Fire"
     },
     "410": {
-      "name": "Vn Bm 002",
+      "name": "Max Flutterby",
       "type": "Bug"
     },
     "411": {
-      "name": "Vn Bm 003",
+      "name": "Max Lightning",
       "type": "Electric"
     },
     "412": {
-      "name": "Vn Bm 004",
+      "name": "Max Strike",
       "type": "Normal"
     },
     "413": {
-      "name": "Vn Bm 005",
+      "name": "Max Knuckle",
       "type": "Fighting"
     },
     "414": {
-      "name": "Vn Bm 006",
+      "name": "Max Phantasm",
       "type": "Ghost"
     },
     "415": {
-      "name": "Vn Bm 007",
+      "name": "Max Hailstorm",
       "type": "Ice"
     },
     "416": {
-      "name": "Vn Bm 008",
+      "name": "Max Ooze",
       "type": "Poison"
     },
     "417": {
-      "name": "Vn Bm 009",
+      "name": "Max Geyser",
       "type": "Water"
     },
     "418": {
-      "name": "Vn Bm 010",
+      "name": "Max Airstream",
       "type": "Flying"
     },
     "419": {
-      "name": "Vn Bm 011",
+      "name": "Max Starfall",
       "type": "Fairy"
     },
     "420": {
-      "name": "Vn Bm 012",
+      "name": "Max Wyrmwind",
       "type": "Dragon"
     },
     "421": {
-      "name": "Vn Bm 013",
+      "name": "Max Mindstorm",
       "type": "Psychic"
     },
     "422": {
-      "name": "Vn Bm 014",
+      "name": "Max Rockfall",
       "type": "Rock"
     },
     "423": {
-      "name": "Vn Bm 015",
+      "name": "Max Quake",
       "type": "Ground"
     },
     "424": {
-      "name": "Vn Bm 016",
+      "name": "Max Darkness",
       "type": "Dark"
     },
     "425": {
-      "name": "Vn Bm 017",
+      "name": "Max Overgrowth",
       "type": "Grass"
     },
     "426": {
-      "name": "Vn Bm 018",
+      "name": "Max Steelspike",
       "type": "Steel"
     },
     "427": {
-      "name": "Vn Bm 019",
+      "name": "G-Max Wildfire",
       "type": "Fire"
     },
     "428": {
-      "name": "Vn Bm 020",
+      "name": "G-Max Befuddle",
       "type": "Bug"
     },
     "429": {
-      "name": "Vn Bm 021",
+      "name": "G-Max Volt Crash",
       "type": "Electric"
     },
     "430": {
-      "name": "Vn Bm 022",
+      "name": "G-Max Gold Rush",
       "type": "Normal"
     },
     "431": {
-      "name": "Vn Bm 023",
+      "name": "G-Max Chi Strike",
       "type": "Fighting"
     },
     "432": {
-      "name": "Vn Bm 024",
+      "name": "G-Max Terror",
       "type": "Ghost"
     },
     "433": {
-      "name": "Vn Bm 025",
+      "name": "G-Max Foam Burst",
       "type": "Water"
     },
     "434": {
-      "name": "Vn Bm 026",
+      "name": "G-Max Resonance",
       "type": "Ice"
     },
     "435": {
-      "name": "Vn Bm 027",
+      "name": "G-Max Cuddle",
       "type": "Normal"
     },
     "436": {
-      "name": "Vn Bm 028",
+      "name": "G-Max Replenish",
       "type": "Normal"
     },
     "437": {
-      "name": "Vn Bm 029",
+      "name": "G-Max Malodor",
       "type": "Poison"
     },
     "438": {
-      "name": "Vn Bm 030",
+      "name": "G-Max Meltdown",
       "type": "Steel"
     },
     "439": {
-      "name": "Vn Bm 031",
+      "name": "G-Max Wind Rage",
       "type": "Flying"
     },
     "440": {
-      "name": "Vn Bm 032",
+      "name": "G-Max Gravitas",
       "type": "Psychic"
     },
     "441": {
-      "name": "Vn Bm 033",
+      "name": "G-Max Stonesurge",
       "type": "Water"
     },
     "442": {
-      "name": "Vn Bm 034",
+      "name": "G-Max Volcalith",
       "type": "Rock"
     },
     "443": {
-      "name": "Vn Bm 035",
+      "name": "G-Max Tartness",
       "type": "Grass"
     },
     "444": {
-      "name": "Vn Bm 036",
+      "name": "G-Max Sweetness",
       "type": "Grass"
     },
     "445": {
-      "name": "Vn Bm 037",
+      "name": "G-Max Sandblast",
       "type": "Ground"
     },
     "446": {
-      "name": "Vn Bm 038",
+      "name": "G-Max Stun Shock",
       "type": "Electric"
     },
     "447": {
-      "name": "Vn Bm 039",
+      "name": "G-Max Centiferno",
       "type": "Fire"
     },
     "448": {
-      "name": "Vn Bm 040",
+      "name": "G-Max Smite",
       "type": "Fairy"
     },
     "449": {
-      "name": "Vn Bm 041",
+      "name": "G-Max Snooze",
       "type": "Dark"
     },
     "450": {
-      "name": "Vn Bm 042",
+      "name": "G-Max Finale",
       "type": "Fairy"
     },
     "451": {
-      "name": "Vn Bm 043",
+      "name": "G-Max Steelsurge",
       "type": "Steel"
     },
     "452": {
-      "name": "Vn Bm 044",
+      "name": "G-Max Depletion",
       "type": "Dragon"
     },
     "453": {
-      "name": "Vn Bm 045",
+      "name": "G-Max Vine Lash",
       "type": "Grass"
     },
     "454": {
-      "name": "Vn Bm 046",
+      "name": "G-Max Cannonade",
       "type": "Water"
     },
     "455": {
-      "name": "Vn Bm 047",
+      "name": "G-Max Drum Solo",
       "type": "Grass"
     },
     "456": {
-      "name": "Vn Bm 048",
+      "name": "G-Max Fireball",
       "type": "Fire"
     },
     "457": {
-      "name": "Vn Bm 049",
+      "name": "G-Max Hydrosnipe",
       "type": "Water"
     },
     "458": {
-      "name": "Vn Bm 050",
+      "name": "G-Max One Blow",
       "type": "Dark"
     },
     "459": {
-      "name": "Vn Bm 051",
+      "name": "G-Max Rapid Flow",
       "type": "Water"
     },
     "460": {
@@ -72318,7 +72376,7 @@
       "type": "Normal"
     },
     "462": {
-      "name": "Force Palm Fast",
+      "name": "Force Palm",
       "type": "Fighting"
     },
     "463": {
@@ -72362,35 +72420,35 @@
       "type": "Electric"
     },
     "473": {
-      "name": "Vn Bm 054",
+      "name": "Guard",
       "type": "Normal"
     },
     "474": {
-      "name": "Vn Bm 055",
+      "name": "Spirit",
       "type": "Normal"
     },
     "475": {
-      "name": "Vn Bm 056",
+      "name": "Guard",
       "type": "Normal"
     },
     "476": {
-      "name": "Vn Bm 057",
+      "name": "Spirit",
       "type": "Normal"
     },
     "477": {
-      "name": "Vn Bm 058",
+      "name": "Guard",
       "type": "Normal"
     },
     "478": {
-      "name": "Vn Bm 059",
+      "name": "Spirit",
       "type": "Normal"
     },
     "479": {
-      "name": "Vn Bm 060",
+      "name": "Behemoth Blade",
       "type": "Steel"
     },
     "480": {
-      "name": "Vn Bm 061",
+      "name": "Behemoth Bash",
       "type": "Steel"
     },
     "482": {
@@ -72398,7 +72456,7 @@
       "type": "Dragon"
     },
     "483": {
-      "name": "Vn Bm 062",
+      "name": "Dynamax Cannon",
       "type": "Dragon"
     },
     "484": {
@@ -72438,7 +72496,7 @@
       "type": "Grass"
     },
     "493": {
-      "name": "Pyroball",
+      "name": "Pyro Ball",
       "type": "Fire"
     },
     "494": {
