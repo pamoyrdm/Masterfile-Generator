@@ -23832,7 +23832,7 @@
         }
       ],
       "form": {
-        "name": "01",
+        "name": "00",
         "id": 37
       },
       "stats": {
@@ -23853,7 +23853,7 @@
         }
       ],
       "form": {
-        "name": "02",
+        "name": "01",
         "id": 38
       },
       "stats": {
@@ -23874,7 +23874,7 @@
         }
       ],
       "form": {
-        "name": "03",
+        "name": "02",
         "id": 39
       },
       "stats": {
@@ -23895,7 +23895,7 @@
         }
       ],
       "form": {
-        "name": "04",
+        "name": "03",
         "id": 40
       },
       "stats": {
@@ -23916,7 +23916,7 @@
         }
       ],
       "form": {
-        "name": "05",
+        "name": "04",
         "id": 41
       },
       "stats": {
@@ -23937,7 +23937,7 @@
         }
       ],
       "form": {
-        "name": "06",
+        "name": "05",
         "id": 42
       },
       "stats": {
@@ -23958,7 +23958,7 @@
         }
       ],
       "form": {
-        "name": "07",
+        "name": "06",
         "id": 43
       },
       "stats": {
@@ -23979,7 +23979,7 @@
         }
       ],
       "form": {
-        "name": "08",
+        "name": "07",
         "id": 44
       },
       "stats": {
@@ -24000,7 +24000,7 @@
         }
       ],
       "form": {
-        "name": "09",
+        "name": "08",
         "id": 121
       },
       "stats": {
@@ -24021,7 +24021,7 @@
         }
       ],
       "form": {
-        "name": "10",
+        "name": "09",
         "id": 122
       },
       "stats": {
@@ -24042,7 +24042,7 @@
         }
       ],
       "form": {
-        "name": "11",
+        "name": "10",
         "id": 123
       },
       "stats": {
@@ -24063,7 +24063,7 @@
         }
       ],
       "form": {
-        "name": "12",
+        "name": "11",
         "id": 124
       },
       "stats": {
@@ -24084,7 +24084,7 @@
         }
       ],
       "form": {
-        "name": "13",
+        "name": "12",
         "id": 125
       },
       "stats": {
@@ -24105,7 +24105,7 @@
         }
       ],
       "form": {
-        "name": "14",
+        "name": "13",
         "id": 126
       },
       "stats": {
@@ -24126,7 +24126,7 @@
         }
       ],
       "form": {
-        "name": "15",
+        "name": "14",
         "id": 127
       },
       "stats": {
@@ -24147,7 +24147,7 @@
         }
       ],
       "form": {
-        "name": "16",
+        "name": "15",
         "id": 128
       },
       "stats": {
@@ -24168,7 +24168,7 @@
         }
       ],
       "form": {
-        "name": "17",
+        "name": "16",
         "id": 129
       },
       "stats": {
@@ -24189,7 +24189,7 @@
         }
       ],
       "form": {
-        "name": "18",
+        "name": "17",
         "id": 130
       },
       "stats": {
@@ -24210,7 +24210,7 @@
         }
       ],
       "form": {
-        "name": "19",
+        "name": "18",
         "id": 131
       },
       "stats": {
@@ -24231,7 +24231,7 @@
         }
       ],
       "form": {
-        "name": "20",
+        "name": "19",
         "id": 132
       },
       "stats": {
@@ -72600,7 +72600,7 @@
       "type": "Dark"
     },
     "616": {
-      "name": "Soak",
+      "name": "Soak Fast",
       "type": "Water"
     },
     "617": {
@@ -72917,1402 +72917,5 @@
       "text": "Ar Photo Social"
     }
   },
-  "grunts": {
-    "0": {
-      "type": "Unset",
-      "gender": 0,
-      "grunt": "Unset",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "1": {
-      "type": "Blanche",
-      "gender": 0,
-      "grunt": "Blanche",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "2": {
-      "type": "Candela",
-      "gender": 0,
-      "grunt": "Candela",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "3": {
-      "type": "Spark",
-      "gender": 0,
-      "grunt": "Spark",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "4": {
-      "type": "Mixed",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          1,
-          4,
-          7
-        ],
-        "second": [
-          2,
-          5,
-          8
-        ],
-        "third": [
-          3,
-          6,
-          9
-        ]
-      }
-    },
-    "5": {
-      "type": "Mixed",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          131,
-          143
-        ],
-        "second": [
-          62,
-          143,
-          282
-        ],
-        "third": [
-          130,
-          143,
-          149
-        ]
-      }
-    },
-    "6": {
-      "type": "Bug",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "7": {
-      "type": "Bug",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": true,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          13,
-          48,
-          767
-        ],
-        "second": [
-          127,
-          347,
-          751
-        ],
-        "third": [
-          212,
-          545,
-          738
-        ]
-      }
-    },
-    "8": {
-      "type": "Darkness",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "9": {
-      "type": "Darkness",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "10": {
-      "type": "Dark",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": true,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          19,
-          261,
-          318
-        ],
-        "second": [
-          215,
-          228,
-          359
-        ],
-        "third": [
-          510,
-          635
-        ]
-      }
-    },
-    "11": {
-      "type": "Dark",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "12": {
-      "type": "Dragon",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          610,
-          633,
-          714
-        ],
-        "second": [
-          103,
-          148,
-          444
-        ],
-        "third": [
-          149,
-          373,
-          445
-        ]
-      }
-    },
-    "13": {
-      "type": "Dragon",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "14": {
-      "type": "Fairy",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": true,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          37,
-          209,
-          280
-        ],
-        "second": [
-          110,
-          209,
-          281
-        ],
-        "third": [
-          38,
-          110,
-          210
-        ]
-      }
-    },
-    "15": {
-      "type": "Fairy",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "16": {
-      "type": "Fighting",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": true,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          56,
-          296,
-          532
-        ],
-        "second": [
-          106,
-          107,
-          237
-        ],
-        "third": [
-          392,
-          534,
-          979
-        ]
-      }
-    },
-    "17": {
-      "type": "Fighting",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "18": {
-      "type": "Fire",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          77,
-          255,
-          607
-        ],
-        "second": [
-          126,
-          257,
-          323
-        ],
-        "third": [
-          467,
-          555,
-          655
-        ]
-      }
-    },
-    "19": {
-      "type": "Fire",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "20": {
-      "type": "Flying",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": true,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          276,
-          333,
-          821
-        ],
-        "second": [
-          41,
-          123,
-          207
-        ],
-        "third": [
-          149,
-          581,
-          733
-        ]
-      }
-    },
-    "21": {
-      "type": "Flying",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "22": {
-      "type": "Grass",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "23": {
-      "type": "Grass",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          114,
-          708,
-          753
-        ],
-        "second": [
-          254,
-          345,
-          755
-        ],
-        "third": [
-          346,
-          652,
-          709
-        ]
-      }
-    },
-    "24": {
-      "type": "Ground",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "25": {
-      "type": "Ground",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": true,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          111,
-          207,
-          328
-        ],
-        "second": [
-          207,
-          329,
-          344
-        ],
-        "third": [
-          330,
-          450,
-          623
-        ]
-      }
-    },
-    "26": {
-      "type": "Ice",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          86,
-          225,
-          363
-        ],
-        "second": [
-          38,
-          364,
-          478
-        ],
-        "third": [
-          362,
-          478,
-          699
-        ]
-      }
-    },
-    "27": {
-      "type": "Ice",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "28": {
-      "type": "Metal",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "29": {
-      "type": "Metal",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          27,
-          304,
-          374
-        ],
-        "second": [
-          227,
-          305,
-          375
-        ],
-        "third": [
-          28,
-          306,
-          476
-        ]
-      }
-    },
-    "30": {
-      "type": "Normal",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "31": {
-      "type": "Normal",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": true,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          137,
-          163,
-          216
-        ],
-        "second": [
-          294,
-          396,
-          759
-        ],
-        "third": [
-          115,
-          217,
-          277
-        ]
-      }
-    },
-    "32": {
-      "type": "Poison",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": true,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          41,
-          43,
-          211
-        ],
-        "second": [
-          30,
-          33,
-          110
-        ],
-        "third": [
-          110,
-          454,
-          591
-        ]
-      }
-    },
-    "33": {
-      "type": "Poison",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "34": {
-      "type": "Psychic",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "35": {
-      "type": "Psychic",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": true,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          96,
-          202,
-          280
-        ],
-        "second": [
-          96,
-          202,
-          578
-        ],
-        "third": [
-          475,
-          579,
-          687
-        ]
-      }
-    },
-    "36": {
-      "type": "Rock",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "37": {
-      "type": "Rock",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": true,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          95,
-          140,
-          408
-        ],
-        "second": [
-          75,
-          408,
-          410
-        ],
-        "third": [
-          76,
-          697,
-          699
-        ]
-      }
-    },
-    "38": {
-      "type": "Water",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          72,
-          98,
-          258
-        ],
-        "second": [
-          260,
-          319,
-          751
-        ],
-        "third": [
-          73,
-          365,
-          658
-        ]
-      }
-    },
-    "39": {
-      "type": "Water",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": true,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          129,
-          349
-        ],
-        "second": [
-          129
-        ],
-        "third": [
-          129,
-          130
-        ]
-      }
-    },
-    "40": {
-      "type": "Player Team Leader",
-      "gender": 0,
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "41": {
-      "type": "Cliff",
-      "gender": 0,
-      "grunt": "Executive",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          104
-        ],
-        "second": [
-          110,
-          143,
-          623
-        ],
-        "third": [
-          248,
-          323,
-          475
-        ]
-      }
-    },
-    "42": {
-      "type": "Arlo",
-      "gender": 0,
-      "grunt": "Executive",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          88
-        ],
-        "second": [
-          80,
-          208,
-          623
-        ],
-        "third": [
-          6,
-          65,
-          212
-        ]
-      }
-    },
-    "43": {
-      "type": "Sierra",
-      "gender": 0,
-      "grunt": "Executive",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          674
-        ],
-        "second": [
-          9,
-          330,
-          598
-        ],
-        "third": [
-          208,
-          229,
-          350
-        ]
-      }
-    },
-    "44": {
-      "type": "Giovanni",
-      "gender": 0,
-      "grunt": "Giovanni",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": true,
-      "encounters": {
-        "first": [
-          53
-        ],
-        "second": [
-          68,
-          115,
-          464
-        ],
-        "third": [
-          644
-        ]
-      }
-    },
-    "45": {
-      "type": "Decoy",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "46": {
-      "type": "Decoy",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          69
-        ],
-        "second": [
-          20,
-          70
-        ],
-        "third": [
-          20,
-          143
-        ]
-      }
-    },
-    "47": {
-      "type": "Ghost",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "48": {
-      "type": "Ghost",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          355,
-          562,
-          769
-        ],
-        "second": [
-          302,
-          356,
-          563
-        ],
-        "third": [
-          94,
-          478,
-          563
-        ]
-      }
-    },
-    "49": {
-      "type": "Electric",
-      "gender": 2,
-      "grunt": "Grunt",
-      "firstReward": true,
-      "secondReward": true,
-      "thirdReward": false,
-      "encounters": {
-        "first": [
-          100,
-          403,
-          694
-        ],
-        "second": [
-          74,
-          81,
-          125
-        ],
-        "third": [
-          181,
-          405,
-          596
-        ]
-      }
-    },
-    "50": {
-      "type": "Electric",
-      "gender": 1,
-      "grunt": "Grunt",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "53": {
-      "type": "Gruntb",
-      "gender": 2,
-      "grunt": "Gruntb",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "54": {
-      "type": "Gruntb",
-      "gender": 1,
-      "grunt": "Gruntb",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "91": {
-      "type": "Willow",
-      "gender": 0,
-      "grunt": "Willow",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "92": {
-      "type": "Willowb",
-      "gender": 0,
-      "grunt": "Willowb",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "93": {
-      "type": "Traveler",
-      "gender": 0,
-      "grunt": "Traveler",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "94": {
-      "type": "Explorer",
-      "gender": 0,
-      "grunt": "Explorer",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "500": {
-      "type": "NPC 0",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "501": {
-      "type": "NPC 1",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "502": {
-      "type": "NPC 2",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "503": {
-      "type": "NPC 3",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "504": {
-      "type": "NPC 4",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "505": {
-      "type": "NPC 5",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "506": {
-      "type": "NPC 6",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "507": {
-      "type": "NPC 7",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "508": {
-      "type": "NPC 8",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "509": {
-      "type": "NPC 9",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "510": {
-      "type": "NPC 10",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "511": {
-      "type": "NPC Blanche",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "512": {
-      "type": "NPC Candela",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "513": {
-      "type": "NPC Spark",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "514": {
-      "type": "NPC 11",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "515": {
-      "type": "NPC 12",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "516": {
-      "type": "NPC 13",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "517": {
-      "type": "NPC 14",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "518": {
-      "type": "NPC 15",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "519": {
-      "type": "NPC 16",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "520": {
-      "type": "NPC 17",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "521": {
-      "type": "NPC 18",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "522": {
-      "type": "NPC 19",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "523": {
-      "type": "NPC 20",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "524": {
-      "type": "Giovanni Unticketed",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "525": {
-      "type": "Sierra Unticketed",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "526": {
-      "type": "Arlo Unticketed",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    },
-    "527": {
-      "type": "Cliff Unticketed",
-      "gender": 0,
-      "grunt": "Event",
-      "firstReward": false,
-      "secondReward": false,
-      "thirdReward": false,
-      "encounters": {
-        "first": [],
-        "second": [],
-        "third": []
-      }
-    }
-  }
+  "grunts": {}
 }
